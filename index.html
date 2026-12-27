@@ -34,6 +34,7 @@
     try {
       var a = new URLSearchParams(location.search).get("animar");
       if (a === "0" || (a === null && localStorage.getItem("croissant-calma") === "1")) d.classList.add("calma");
+      sessionStorage.removeItem("croissant-paso");
     } catch (e) {}
     // Red de seguridad: si el programa no llegara a andar, a los 4 segundos se muestra todo quieto en su lugar
     setTimeout(function () { if (!d.dataset.listo) d.classList.remove("js"); }, 4000);
@@ -87,12 +88,12 @@
 <!-- LA CARTA: los platos se cambian en fuentes/carta.json -->
 <section class="carta" id="carta">
   <div class="carta-fotos" id="carta-fotos">
-    <div class="foto"><div><img src="img/croissants-720.webp" srcset="img/croissants-720.webp 720w, img/croissants-1000.webp 1000w, img/croissants-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1950" style="object-position:50% 22%" alt="Croissants y un café sobre una mesa oscura" loading="lazy" decoding="async"></div></div>
-    <div class="foto"><div><img src="img/dulce-720.webp" srcset="img/dulce-720.webp 720w, img/dulce-1000.webp 1000w, img/dulce-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1950" style="object-position:50% 24%" alt="Waffles con frutillas, arándanos y crema" loading="lazy" decoding="async"></div></div>
-    <div class="foto"><div><img src="img/latte-720.webp" srcset="img/latte-720.webp 720w, img/latte-1000.webp 1000w, img/latte-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1734" style="object-position:50% 88%" alt="Café con leche con dibujo en la espuma" loading="lazy" decoding="async"></div></div>
-    <div class="foto"><div><img src="img/te-720.webp" srcset="img/te-720.webp 720w, img/te-1000.webp 1000w, img/te-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1872" style="object-position:50% 62%" alt="Té servido desde una tetera de porcelana con flores" loading="lazy" decoding="async"></div></div>
-    <div class="foto"><div><img src="img/cocina-720.webp" srcset="img/cocina-720.webp 720w, img/cocina-1000.webp 1000w, img/cocina-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1658" style="object-position:50% 42%" alt="Plato con huevos revueltos y pan tostado" loading="lazy" decoding="async"></div></div>
-    <div class="foto"><div><img src="img/matcha-720.webp" srcset="img/matcha-720.webp 720w, img/matcha-1000.webp 1000w, img/matcha-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1599" style="object-position:50% 74%" alt="Vaso de matcha en capas con frutos rojos" loading="lazy" decoding="async"></div></div>
+    <div class="foto"><div><img src="img/croissants-720.webp" srcset="img/croissants-720.webp 720w, img/croissants-1000.webp 1000w, img/croissants-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1950" style="object-position:50% 22%" alt="Croissants y un café sobre una mesa oscura" loading="lazy" fetchpriority="low" decoding="async"></div></div>
+    <div class="foto"><div><img src="img/dulce-720.webp" srcset="img/dulce-720.webp 720w, img/dulce-1000.webp 1000w, img/dulce-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1950" style="object-position:50% 24%" alt="Waffles con frutillas, arándanos y crema" loading="lazy" fetchpriority="low" decoding="async"></div></div>
+    <div class="foto"><div><img src="img/latte-720.webp" srcset="img/latte-720.webp 720w, img/latte-1000.webp 1000w, img/latte-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1734" style="object-position:50% 88%" alt="Café con leche con dibujo en la espuma" loading="lazy" fetchpriority="low" decoding="async"></div></div>
+    <div class="foto"><div><img src="img/te-720.webp" srcset="img/te-720.webp 720w, img/te-1000.webp 1000w, img/te-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1872" style="object-position:50% 62%" alt="Té servido desde una tetera de porcelana con flores" loading="lazy" fetchpriority="low" decoding="async"></div></div>
+    <div class="foto"><div><img src="img/cocina-720.webp" srcset="img/cocina-720.webp 720w, img/cocina-1000.webp 1000w, img/cocina-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1658" style="object-position:50% 42%" alt="Plato con huevos revueltos y pan tostado" loading="lazy" fetchpriority="low" decoding="async"></div></div>
+    <div class="foto"><div><img src="img/matcha-720.webp" srcset="img/matcha-720.webp 720w, img/matcha-1000.webp 1000w, img/matcha-1300.webp 1300w" sizes="(min-width: 900px) 50vw, 100vw" width="1300" height="1599" style="object-position:50% 74%" alt="Vaso de matcha en capas con frutos rojos" loading="lazy" fetchpriority="low" decoding="async"></div></div>
     <div class="carta-titulo"><svg class="carta-logo" viewBox="130 662 730 146" aria-hidden="true"><use href="#l-nombre"/></svg><h2>La carta</h2></div>
   </div>
   <div class="carta-texto">
@@ -251,6 +252,70 @@
 
 <!-- El programa va adentro de la página, para que nunca falte. Se edita en fuentes/plantilla/pagina.js -->
 <script>
+/* EL PASO entre secciones y entre páginas: un telón de madera sube, cambia lo de atrás y sigue de largo. Lo usan las tres páginas.
+   Con reloj y no con avisos del navegador: si algo falla, el telón se va solo y nunca tapa la página */
+var Paso = (function () {
+  "use strict";
+  var raiz = document.documentElement, telon = document.createElement("div"), ocupado = false, reloj;
+  telon.className = "telon"; telon.setAttribute("aria-hidden", "true");
+  telon.innerHTML = '<svg viewBox="130 662 730 146"><use href="#l-nombre"/></svg>';
+  document.body.appendChild(telon);
+  function calma() { return raiz.classList.contains("calma"); }
+  function poner(c) { telon.className = "telon" + (c ? " " + c : ""); }
+  function abrir() { clearTimeout(reloj); poner("abre"); reloj = setTimeout(function () { poner(""); ocupado = false; }, 520); }
+  // Pase lo que pase (pestaña en segundo plano, equipo trabado), a los dos segundos el telón se va
+  var seguro; function vigilar(ms) { clearTimeout(seguro); seguro = setTimeout(function () { if (ocupado) limpiar(); }, ms); }
+  function limpiar() { clearTimeout(reloj); poner(""); ocupado = false; }
+  // Espera, tapado, a que las fotos de adonde se llega estén listas para dibujar. Nunca más de 350 ms
+  function fotos(destino, sigue) {
+    var ya = false, fin = function () { if (!ya) { ya = true; sigue(); } }, alto = innerHeight;
+    var ims = [].slice.call(destino.querySelectorAll("img")).filter(function (i) { var r = i.getBoundingClientRect(); return r.width && r.top < alto && r.bottom > 0 && getComputedStyle(i).visibility !== "hidden"; });
+    ims.forEach(function (i) { i.loading = "eager"; });
+    Promise.all(ims.map(function (i) { return i.decode ? i.decode().catch(function () {}) : 0; })).then(fin);
+    setTimeout(fin, 350);
+  }
+  function ir(destino) {   // salto seco: el desplazamiento suave de la página se apaga un instante
+    raiz.style.scrollBehavior = "auto"; destino.scrollIntoView(); raiz.style.scrollBehavior = "";
+  }
+  // La primera vez que se dibuja una sección, la placa de video puede tardar. Se espera detrás del telón hasta que los cuadros salgan parejos
+  // (un instante en la mayoría de los equipos, nunca más de 800 ms), así la apertura se ve entera
+  function respiro(sigue) {
+    var inicio = performance.now(), antes = inicio, bien = 0, hecho = false, fin = function () { if (!hecho) { hecho = true; sigue(); } };
+    requestAnimationFrame(function k() {
+      var t = performance.now(); bien = t - antes < 34 ? bien + 1 : 0; antes = t;
+      if (t - inicio > 110 && bien > 3) fin(); else if (!hecho) requestAnimationFrame(k);
+    });
+    setTimeout(fin, 800);
+  }
+  function avisar(destino) { if (destino.alLlegar && !calma()) destino.alLlegar(); }
+  // Lleva a una sección. "salida" es opcional: la animación propia de donde se sale; devuelve cuánto dura
+  function llevar(destino, salida) {
+    if (ocupado) return;
+    var lejos = Math.abs(destino.getBoundingClientRect().top) > innerHeight * 1.2;
+    if (calma()) return ir(destino);
+    if (!salida && !lejos) return destino.scrollIntoView();
+    ocupado = true; vigilar(2600);
+    var espera = salida ? salida() : 300;
+    if (!salida) poner("tapa");
+    setTimeout(function () {
+      poner("tapado"); ir(destino);
+      requestAnimationFrame(function () { fotos(destino, function () { if (!ocupado) return; ir(destino); avisar(destino); respiro(function () { if (!ocupado) return; abrir(); avisar(destino); }); }); });
+    }, espera);
+  }
+  // De una página a otra
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href$=".html"]');
+    if (!a || a.target || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || calma()) return;
+    e.preventDefault();
+    if (ocupado) return;
+    ocupado = true; poner("tapa");
+    try { sessionStorage.setItem("croissant-paso", "1"); } catch (x) {}
+    setTimeout(function () { location.href = a.href; }, 290);
+    vigilar(4000);   // si la otra página no abre, se destapa esta
+  });
+  addEventListener("pageshow", function (e) { if (e.persisted) limpiar(); });
+  return { llevar: llevar };
+})();
 /* LA CARTA: secciones, fotos y la lista de lo elegido. La usan la página y la carta sola */
 (function () {
   "use strict";
@@ -285,11 +350,17 @@
     });
   });
   elegir(0, true);
+  // Al llegar a la carta: la foto se acomoda y los platos entran en fila
+  carta.alLlegar = function () {
+    var l = listas[actual]; l.classList.remove("llega"); carta.classList.remove("recibe"); void carta.offsetWidth;
+    l.classList.add("llega"); carta.classList.add("recibe"); setTimeout(function () { carta.classList.remove("recibe"); }, 1300);
+  };
+  if (document.body.classList.contains("sola") && !document.documentElement.classList.contains("calma")) carta.alLlegar();
   // Con el dedo también se pasa de sección, de costado
   var x0 = null, y0 = 0;
   carta.addEventListener("touchstart", function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
   carta.addEventListener("touchend", function (e) {
-    if (x0 === null || uno("#pedido").open) return;
+    if (x0 === null || uno("#pedido").hasAttribute("open")) return;
     var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
     if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 2) { var n = actual + (dx < 0 ? 1 : -1); if (n >= 0 && n < solapas.length) elegir(n); }
   }, { passive: true });
@@ -303,6 +374,15 @@
   /* LO ELEGIDO. Queda en este teléfono, mientras la pestaña esté abierta: no se manda a ningún lado */
   var platos = todos(".plato"), lista = {}, panel = uno("#pedido"), aviso = uno("#eleccion"), clave = "croissant-elegido";
   try { lista = JSON.parse(sessionStorage.getItem(clave)) || {}; } catch (e) {}
+  // En navegadores viejos no existe la ventana propia del navegador: se abre igual, a pantalla completa
+  function abierto() { return panel.hasAttribute("open"); }
+  function abrir() { panel.classList.remove("va"); if (panel.showModal) panel.showModal(); else { panel.setAttribute("open", ""); panel.classList.add("simple"); uno("#pedido-cerrar").focus(); } }
+  function cerrar() {
+    if (!abierto() || panel.classList.contains("va")) return;
+    panel.classList.add("va");
+    setTimeout(function () { panel.classList.remove("va"); if (panel.close) panel.close(); else { panel.removeAttribute("open"); uno("#ver-eleccion").focus(); } }, document.documentElement.classList.contains("calma") ? 0 : 200);
+  }
+  var habia = -1;
   function mostrar() {
     var total = 0, ul = uno("#pedido-lista");
     platos.forEach(function (b) { var si = !!lista[b.dataset.que]; b.setAttribute("aria-pressed", si); });
@@ -314,25 +394,27 @@
       menos.type = mas.type = "button"; menos.textContent = "−"; mas.textContent = "+";
       menos.setAttribute("aria-label", "Uno menos: " + k); mas.setAttribute("aria-label", "Uno más: " + k);
       menos.onclick = function () { cambiar(k, -1, "menos"); }; mas.onclick = function () { cambiar(k, 1, "mas"); };
-      li.dataset.que = k; li.append(t, menos, c, mas); ul.appendChild(li);
+      li.dataset.que = k; [t, menos, c, mas].forEach(function (n) { li.appendChild(n); }); ul.appendChild(li);
     });
     uno("#cuantos").textContent = total;
     aviso.hidden = !total;
+    if (habia > 0 && total > habia) { var n = uno("#cuantos"); n.classList.remove("late"); void n.offsetWidth; n.classList.add("late"); }
+    habia = total;
     try { sessionStorage.setItem(clave, JSON.stringify(lista)); } catch (e) {}
-    if (!total && panel.open) panel.close();
+    if (!total && abierto()) cerrar();
   }
   function cambiar(k, n, cual) {
     lista[k] = (lista[k] || 0) + n;
     if (lista[k] < 1) delete lista[k];
     mostrar();
     var li = todos("#pedido-lista li").filter(function (l) { return l.dataset.que === k; })[0];
-    if (li) todos("button", li)[cual === "menos" ? 0 : 1].focus(); else if (panel.open) uno("#pedido-cerrar").focus();
+    if (li) todos("button", li)[cual === "menos" ? 0 : 1].focus(); else if (abierto()) uno("#pedido-cerrar").focus();
   }
   platos.forEach(function (b) { b.addEventListener("click", function () { var k = b.dataset.que; if (lista[k]) delete lista[k]; else lista[k] = 1; mostrar(); }); });
-  uno("#ver-eleccion").addEventListener("click", function () { panel.showModal(); });
-  uno("#pedido-cerrar").addEventListener("click", function () { panel.close(); });
+  uno("#ver-eleccion").addEventListener("click", abrir);
+  uno("#pedido-cerrar").addEventListener("click", cerrar);
   uno("#pedido-vaciar").addEventListener("click", function () { lista = {}; mostrar(); });
-  panel.addEventListener("click", function (e) { if (e.target === panel) panel.close(); });
+  panel.addEventListener("click", function (e) { if (e.target === panel) cerrar(); });
   mostrar();
 })();
 /* CROISSANT: 1 Portada · 2 Apariciones · 3 Barra · 4 El día · 5 Copiar dirección · 6 Sin animaciones. La carta está en carta.js */
@@ -413,7 +495,14 @@
     try { history.pushState(null, "", a.getAttribute("href")); } catch (x) {}
     destino.tabIndex = -1;
     destino.focus({ preventScroll: true });
-    destino.scrollIntoView();
+    // Desde la portada, las dos mitades del croissant se terminan de abrir y dejan pasar
+    var arriba = portada.getBoundingClientRect().bottom > innerHeight * .6;
+    Paso.llevar(destino, a.closest(".portada") && arriba && destino !== portada ? function () { 
+      portada.classList.add("sale");
+      // Ya tapada, vuelve a su lugar y queda quieta: si siguiera animándose fuera de la vista obligaría a redibujar toda la carta
+      setTimeout(function () { portada.classList.remove("sale"); portada.classList.add("quieta"); }, 435);
+      return 430;
+    } : null);
   });
 
   /* 4 EL DÍA. Se abre la capa de esta hora en Córdoba; las demás, al tocarlas */
