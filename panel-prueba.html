@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Panel de Croissant</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#24110d">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-title" content="Mi carta">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preload" href="letras/alegreya-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* PANEL DE CROISSANT. Para usar con una mano: letra grande, todo lo importante abajo, un solo botón fuerte por pantalla */
+@font-face { font-family: Rufina; font-weight: 700; font-display: swap; src: url(letras/rufina-700.woff2) format("woff2"); }
+@font-face { font-family: Rufina; font-weight: 700; font-display: swap; src: url(data:font/woff2;base64,d09GMgABAAAAAAWUAA4AAAAACPgAAAU9AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVREADQRCAqLFIk0ATYCJAMsCxgABCAFbAcgGw8HUZROznAQPwrjZqeJo4nieDlEo6gbbypl8aAtzl7BE7+/78y8+6VVgxztDCAitXVJLGk3JDBJb+i97Gdab1pnhWThFF4xBZluD0LOwOLOD/z0VxOVZGLicvrTWlNgioX4Yw3KxtTp3VPYJTQE2rwIMgk0IMyzbYmFNViPAyvV5mC/fRwCBPHiB0DqG0tqgBsDYNsAFVgbg3PDE0dAFG4V5dtGXXoCHKDjmgs0iftIK9GCg2bhrsZ+ErALiqi2Ru3ANPCsVpZr3XEtCQtBcKNAjACkzWxODkyEAP5yWYDxCIawac/oCaCtqwTDgipabohtQkwbkkADilj9OFqRDfmtEScVXxZDU9E3gjhIiS6PbG2BmCFUhAuKvEPYzysvjUFrzCqTiaIDATDX72csDwbhvFCodrkfzA0gdAjOC1IRc7ceRMBxkLHcL4P05dMwfOfYJQa8umo3nPTXIPR1MbJhS5sQxi0PZsPbIeDm3LMyfoVz8CTYvnHP3oLzTiuPhyiaLFegElEnFYdOwXm3Efqmak+28SJCF8+z4UDnNsnc5qVgI/N6x67IC/4Oc3rq44FfZs3cnQflx0xdvry7PTS7YQfY8LhxNeZLyBNGasIZ128z96qNPVApmg8itOs4n6IvXpQPbdMl2Xjiz4oWuNrl28fZceWMAN0f8k9kr0WBCz9CbO5OF8ApPkSXrbq45VcEjO1w3j7exQDto1PBv+VeDev46f0uhRsRIgKvIihmXmHuJevPTzMOKoxMKy4/yh58QnzOWvAaSTfe4pbLt8+L2X6v57KOlE+qsG32DTp2Ta4vLZv+HluoIcfOyQ1kkiHv+J6Dj7LtyzPkHtt70LoPxB0oFJ76zEdthWFKoilsLiqdHSXdixFPVWgLY0QE/mJskeV4czIzmuvaKMpg/42rzWExhPHMMFtGuLUE2lPHl1V723L6JSMGo8jB4HPOrX34Oxc7L8RUAu5Ty6VSDgAahkm7Lo9syVhhgz61vayA0JIlmV3cXJ0jaZZvElPQi0vWifmwt286L9NJYJWZpKVp4iUOI+ZgTMwf/ui9Hb+pyvPtmV49+9bey/9zJRH+i7zDZRvKmWAKYeOvGvJQy6/o7DA3vvba3lR7IdDsAZ0lF93F9/ftBbufIWgSS1NgSLjvKUF1tk6ioNHmdnaNyyElroS1q7dyRNNwYSUmijq69QSX/4MBLTEbRBVGOfp91OK6cc417J8iqiRUX9M1P+aKtmBYr4D7+5WnW5LEqzXlnOVUU9JEkb0I5W3iNhb3EPXyBF3C4caz7QTpEsmzGvS5zd4iW89wpmPajF3bJpFH57eCb9vRekt3WjvWlTSUiGYlC5gy+Z+CfOlYw7giX2mfScFTlJMsPZGkIZKqYJW4rBcCAUODRKPKqigiJT5szHzUkGEj5NdxNeEmzVVm0k4U6XOsZSN6r2VAavfm6NM8Fdlhw+WiKq2WVVisw2NuirWEx22pNHos+iIi2+DsxADP+Dm7d0woPDqnpVZ87XXx71zJJlzSLWE+efJpSZJojraEt6ivM3ma0FmI8i5zGku69XWKBLwwcsy3N9KZX+rCNOn1+pxWT7G125cJABBASj+britvtSea3mLCrTsAXArLSwBw2+w/jdt+UYM+B+JEDamPsa5TCsDfBgR0fBpFNb1eIGOJl1EEmkiyxuKWFzA1Uihf4KiOrKmY7WDNR0eASDDpoBYLMR41wE1NKwT8uFcMW2AAjflqQbwkUcsic4wxxDjTTDLFGi2sMcwc04zSyyLzDLOABQD2PtEAAAAA) format("woff2"); unicode-range: U+30-39; }
+@font-face { font-family: "Alegreya Sans"; font-weight: 400; font-display: swap; src: url(letras/alegreya-400.woff2) format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-weight: 700; font-display: swap; src: url(letras/alegreya-700.woff2) format("woff2"); }
+:root { --madera: #24110d; --cafe: #6d3a1f; --porcelana: #fffaf0; --miga: #f6ecd8; --flor: #e27a93; --flor-tinta: #a62c4e; --rojo: #a3261c; --hoja: #2f6b45; --raya: rgba(36, 17, 13, .16); --lado: 20px; --nav: 64px; --sale: cubic-bezier(.16, .84, .3, 1); --titulo: Rufina, Georgia, serif; }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { color-scheme: only light; background: var(--porcelana); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; color: var(--madera); font: 400 1.1875rem/1.36 "Alegreya Sans", Arial, sans-serif; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+h1, h2, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { font: 700 2rem/1.06 var(--titulo); text-wrap: balance; }
+h1:focus { outline: 0; }
+button, input, textarea { font: inherit; color: inherit; border-radius: 0; }
+button { border: 0; padding: 0; background: none; cursor: pointer; touch-action: manipulation; }
+small { display: block; font-size: 1.0625rem; line-height: 1.25; color: var(--cafe); }
+:focus-visible { outline: 3px solid var(--flor-tinta); outline-offset: 2px; }
+.espera { padding: 30vh var(--lado) 0; text-align: center; color: var(--cafe); }
+#centro { padding-bottom: calc(var(--nav) + 28px + env(safe-area-inset-bottom)); }
+main { max-width: 620px; margin: 0 auto; padding: 0 var(--lado); }
+
+/* Botones */
+.boton { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 8px 22px; background: var(--flor); color: var(--madera); font-weight: 700; font-size: 1.25rem; line-height: 1.1; transition: transform .12s, background-color .2s; }
+.boton:active { transform: scale(.98); }
+.boton:disabled { opacity: .55; cursor: default; }
+.boton.linea { background: none; box-shadow: inset 0 0 0 2px var(--madera); }
+.boton.claro { min-height: 44px; padding: 6px 16px; background: var(--porcelana); font-size: 1.125rem; }
+.boton.rojo { background: var(--rojo); color: var(--porcelana); }
+.mas, .texto-rojo, .volver { min-height: 48px; font-weight: 700; color: var(--flor-tinta); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; text-align: left; }
+.texto-rojo { color: var(--rojo); }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.dos .boton { padding: 8px 10px; font-size: 1.125rem; }
+.problema { margin: 14px 0; padding: 13px 16px; background: #fbe3df; color: #7c1a12; font-weight: 700; }
+
+/* Cabeza */
+.cabeza { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 0 calc(var(--lado) * -1); padding: calc(18px + env(safe-area-inset-top)) var(--lado) 18px; background: var(--madera); color: var(--porcelana); }
+.cabeza .boton { flex: none; }
+.intro { margin-top: 18px; }
+.volver { padding: calc(6px + env(safe-area-inset-top)) 0 0; }
+.volver + .cabeza { margin-top: 4px; padding-top: 18px; }
+
+/* La carta */
+.arriba { position: sticky; z-index: 3; top: 0; margin: 0 calc(var(--lado) * -1); background: var(--porcelana); border-bottom: 1px solid var(--raya); }
+.buscar { display: block; width: calc(100% - var(--lado) * 2); height: 50px; margin: 12px var(--lado) 10px; padding: 0 16px; border: 0; background: var(--miga); -webkit-appearance: none; appearance: none; }
+.buscar::placeholder { color: var(--cafe); opacity: 1; }
+.tira { position: relative; display: flex; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; padding: 0 calc(var(--lado) - 12px); }
+.tira::-webkit-scrollbar { display: none; }
+.tira button { position: relative; flex: 1 0 auto; min-height: 48px; padding: 0 12px; font-weight: 700; white-space: nowrap; color: var(--cafe); }
+.tira button::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 4px; background: var(--flor-tinta); transform: scaleX(0); transition: transform .25s var(--sale); }
+.tira button[aria-selected="true"] { color: var(--madera); }
+.tira button[aria-selected="true"]::after { transform: none; }
+.lugar h2 { padding: 26px 0 8px; color: var(--flor-tinta); font-size: 1.75rem; }
+li { border-bottom: 1px solid var(--raya); }
+.fila { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 62px; padding: 10px 0; text-align: left; }
+.fila .nombre { font: 700 1.25rem/1.16 var(--titulo); }
+.fila small { margin-top: 3px; font: 400 1.0625rem/1.2 "Alegreya Sans", Arial, sans-serif; }
+.fila .precio { flex: none; padding: 9px 13px; background: var(--miga); font-weight: 700; font-size: 1.25rem; line-height: 1.1; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.fila:active .precio { background: var(--flor); }
+.fila.apagado .nombre, .fila.apagado .precio { color: var(--cafe); }
+.fila.apagado small { font-weight: 700; color: var(--flor-tinta); }
+.fila.recien { animation: recien 1.8s ease-out; }
+@keyframes recien { from { background: #f9dfe4; } to { background: transparent; } }
+.abajo { display: flex; flex-wrap: wrap; gap: 0 26px; }
+.nada { padding: 34px 0; color: var(--cafe); }
+.menu .fila { min-height: 76px; }
+
+/* Hoja que sube desde abajo */
+dialog { border: 0; padding: 0; color: inherit; }
+dialog::backdrop { background: rgba(36, 17, 13, .6); animation: aparece .2s; }
+.hoja { position: fixed; inset: auto 0 0; width: 100%; max-width: 620px; max-height: calc(100% - 28px); margin: 0 auto; background: var(--porcelana); overflow: auto; overscroll-behavior: contain; animation: sube .32s var(--sale); }
+.hoja.va { transform: translateY(100%); transition: transform .2s ease-in; }
+.hoja > header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 22px var(--lado) 0; }
+.hoja h2 { font-size: 1.75rem; }
+.cerrar { flex: none; position: relative; width: 48px; height: 48px; margin: -10px -14px -6px 0; }
+.cerrar::before, .cerrar::after { content: ""; position: absolute; left: 13px; top: 23px; width: 22px; height: 3px; background: currentColor; transform: rotate(45deg); }
+.cerrar::after { transform: rotate(-45deg); }
+.cuerpo { padding: 14px var(--lado) 6px; }
+.cuerpo > p + p { margin-top: 12px; }
+.pie-hoja { position: sticky; bottom: 0; display: flex; gap: 10px; padding: 12px var(--lado) calc(16px + env(safe-area-inset-bottom)); background: var(--porcelana); }
+.pie-hoja .boton { flex: 1; }
+.pie-hoja + .problema, .hoja .problema { margin: 6px var(--lado); }
+@keyframes sube { from { transform: translateY(100%); } }
+@keyframes aparece { from { opacity: 0; } }
+
+/* Precio y campos */
+.precio-grande { display: flex; align-items: center; background: var(--miga); font: 700 3rem/1 "Alegreya Sans", Arial, sans-serif; }
+.precio-grande span { flex: none; padding: 0 0 0 18px; color: var(--cafe); }
+.precio-grande span:last-child { padding: 0 18px 0 0; }
+.numero { flex: 1; min-width: 0; width: 100%; height: 84px; padding: 0 16px 0 12px; border: 0; background: none; font-variant-numeric: lining-nums tabular-nums; }
+.numero::placeholder { font-size: 1.75rem; color: var(--cafe); opacity: 1; }
+.numero:focus-visible { outline: 0; }
+.precio-grande:focus-within { box-shadow: inset 0 -4px 0 var(--flor-tinta); }
+.antes { min-height: 1.6em; margin-top: 8px; font-weight: 700; color: var(--flor-tinta); }
+.dato { font-size: 1.0625rem; line-height: 1.3; color: var(--cafe); }
+.campo { position: relative; margin-top: 18px; }
+.campo label, .rotulo { display: block; margin-bottom: 6px; font-weight: 700; }
+.campo input, .campo textarea, .horarios input, .cuerpo > input { display: block; width: 100%; min-height: 54px; padding: 12px 14px; border: 0; background: var(--miga); font-size: 1.1875rem; line-height: 1.3; }
+.campo textarea { resize: vertical; }
+.campo input:focus, .campo textarea:focus, .horarios input:focus { outline: 0; box-shadow: inset 0 -3px 0 var(--flor-tinta); }
+.campo small { margin-top: 6px; }
+.ojo { position: absolute; right: 0; top: 32px; min-height: 54px; padding: 0 14px; font-weight: 700; color: var(--flor-tinta); }
+.campo:has(.ojo) input { padding-right: 96px; }
+.horarios .dos + .dos { margin-top: 10px; }
+.llave { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 66px; margin-top: 14px; padding: 8px 0; border-top: 1px solid var(--raya); border-bottom: 1px solid var(--raya); font-weight: 700; cursor: pointer; }
+.llave small { font-weight: 400; }
+.llave input { flex: none; appearance: none; -webkit-appearance: none; position: relative; width: 62px; height: 36px; margin: 0; border-radius: 18px; background: #8d7266; cursor: pointer; transition: background-color .2s; }
+.llave input::after { content: ""; position: absolute; left: 4px; top: 4px; width: 28px; height: 28px; border-radius: 50%; background: var(--porcelana); transition: transform .2s var(--sale); }
+.llave input:checked { background: var(--flor-tinta); }
+.llave input:checked::after { transform: translateX(26px); }
+details { margin-top: 6px; }
+summary { display: flex; align-items: center; min-height: 54px; font-weight: 700; color: var(--flor-tinta); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+details .dos { margin-top: 18px; }
+.borrar { margin: 12px 0 8px; }
+.borrar p { margin: 10px 0; font-weight: 700; }
+
+/* Todos los precios */
+.bloque { padding: 22px 0 0; }
+.elegir { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; box-shadow: inset 0 0 0 2px var(--madera); }
+.elegir button { min-height: 52px; padding: 6px 8px; font-weight: 700; line-height: 1.12; }
+.elegir button[aria-checked="true"] { background: var(--madera); color: var(--porcelana); }
+.porciento { display: grid; grid-template-columns: 72px 1fr 72px; gap: 10px; margin-top: 12px; }
+.paso { background: var(--miga); font-weight: 700; font-size: 2.25rem; line-height: 1; }
+.paso:active { background: var(--flor); }
+.porciento .numero { padding: 0 6px 0 16px; text-align: right; }
+.porciento .precio-grande span { padding-right: 22%; }
+.partes { margin-top: 10px; }
+.partes label { display: flex; align-items: center; gap: 14px; min-height: 52px; border-bottom: 1px solid var(--raya); font-weight: 700; cursor: pointer; }
+.partes input { flex: none; width: 26px; height: 26px; margin: 0; accent-color: var(--flor-tinta); }
+.quedan h2 { padding: 28px 0 6px; font-size: 1.5rem; }
+.quedan li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 14px; padding: 11px 0; font-variant-numeric: lining-nums tabular-nums; }
+.quedan s { color: var(--cafe); }
+.accion { position: sticky; z-index: 2; bottom: calc(var(--nav) + env(safe-area-inset-bottom)); display: grid; gap: 10px; margin: 20px calc(var(--lado) * -1) 0; padding: 12px var(--lado); background: var(--porcelana); }
+
+/* Aviso, historia */
+.ideas { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.ideas button { min-height: 44px; padding: 6px 15px; border-radius: 22px; box-shadow: inset 0 0 0 2px var(--flor-tinta); color: var(--flor-tinta); font-weight: 700; font-size: 1.0625rem; line-height: 1.1; }
+.muestra { padding: 13px 16px 14px; background: #f9dfe4; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.muestra.vacia { background: var(--miga); font-weight: 400; color: var(--cafe); }
+.historia li { padding: 15px 0 6px; }
+.historia li p { font-weight: 700; line-height: 1.28; overflow-wrap: anywhere; }
+.historia li small { margin: 4px 0 6px; }
+.cita { padding: 12px 16px; background: var(--miga); font-weight: 700; }
+
+/* Barra de abajo */
+nav { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, 1fr); padding: 0 max(6px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(6px, env(safe-area-inset-left)); background: var(--madera); color: var(--porcelana); }
+nav button { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: var(--nav); font-weight: 700; font-size: 1.0625rem; line-height: 1; }
+nav button::before { content: ""; position: absolute; top: 0; left: 14%; right: 14%; height: 4px; background: var(--flor); transform: scaleX(0); transition: transform .25s var(--sale); }
+nav button[aria-current]::before { transform: none; }
+nav button[aria-current] { color: #f6b9c8; }
+nav :focus-visible { outline-color: var(--porcelana); outline-offset: -5px; }
+nav i { position: relative; width: 24px; height: 20px; }
+.i-carta { border-top: 3px solid; border-bottom: 3px solid; }
+.i-carta::before { content: ""; position: absolute; left: 0; right: 7px; top: 5px; height: 3px; background: currentColor; }
+.i-precios::before { content: "$"; position: absolute; inset: -3px 0 0; text-align: center; font-style: normal; font-size: 1.6rem; line-height: 1; }
+.i-aviso { height: 15px; margin-bottom: 5px; border: 3px solid; }
+.i-aviso::after { content: ""; position: absolute; left: 3px; top: 100%; border: solid transparent; border-width: 0 7px 7px 0; border-top: 7px solid; border-left: 0; }
+.i-mas { display: flex; }
+.i-mas::before { content: ""; position: absolute; left: 0; top: 8px; width: 5px; height: 5px; border-radius: 50%; background: currentColor; box-shadow: 9.5px 0 0 currentColor, 19px 0 0 currentColor; }
+
+/* Mensaje corto con "Deshacer" */
+.brindis { position: fixed; z-index: 20; left: 12px; right: 12px; bottom: calc(var(--nav) + 12px + env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: space-between; gap: 14px; max-width: 596px; min-height: 58px; margin: 0 auto; padding: 8px 8px 8px 18px; background: var(--hoja); color: #fff; font-weight: 700; line-height: 1.2; animation: brinda .3s var(--sale); }
+.brindis.va { opacity: 0; transition: opacity .25s; }
+.brindis button { flex: none; min-height: 44px; padding: 0 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 5px; }
+@keyframes brinda { from { transform: translateY(24px); opacity: 0; } }
+
+/* La carta de verdad */
+.ventana { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; background: var(--madera); }
+.ventana[open] { display: flex; flex-direction: column; }
+.ventana header { display: flex; align-items: center; justify-content: space-between; padding: calc(8px + env(safe-area-inset-top)) var(--lado) 8px; color: var(--porcelana); }
+iframe { flex: 1; display: block; width: 100%; height: 100%; border: 0; background: var(--porcelana); }
+aside { display: none; }
+
+/* Entrar */
+.puerta main { max-width: 460px; min-height: 100vh; min-height: 100svh; padding-top: calc(9vh + env(safe-area-inset-top)); padding-bottom: 40px; }
+.puerta h1 { font-size: 2.5rem; }
+.puerta .logo { margin-bottom: 20px; }
+.puerta form { margin-top: 12px; }
+.puerta form .boton { width: 100%; margin-top: 24px; }
+.puerta .rotulo { margin-top: 16px; }
+.puerta details p { padding-bottom: 10px; }
+
+@media (min-width: 700px) { :root { --lado: 28px; } }
+@media (min-width: 1000px) {
+  #app { display: grid; grid-template-columns: minmax(0, 1fr) 410px; }
+  .puerta #app { display: block; }
+  #app > aside { display: block; position: sticky; top: 0; height: 100vh; border-left: 1px solid var(--raya); }
+  nav { right: 410px; grid-template-columns: repeat(4, 150px); justify-content: center; }
+  .ver { display: none; }
+  .hoja { left: 0; right: 410px; }
+  .brindis { right: 422px; }
+}
+@media (hover: hover) { .fila:hover .precio { background: #efd9c4; } .boton:hover { background: #ea93a8; } .boton.linea:hover { background: rgba(226, 122, 147, .2); } .boton.claro:hover { background: #fff; } .boton.rojo:hover { background: #8a1d14; } }
+</style>
+</head>
+<body>
+<div id="app"><p class="espera">Abriendo el panel…</p></div>
+<noscript><p class="espera">Para usar el panel hace falta activar JavaScript en el navegador.</p></noscript>
+<script>
+"use strict";(()=>{
+/* LAS REGLAS DE LA CARTA. Recibe la carta y un cambio, y devuelve la carta nueva con un resumen en palabras.
+   No sabe nada de internet ni de bases de datos: la usan el servidor y el modo de prueba */
+class Error400 extends Error {}
+const mal = t => { throw new Error400(t); };
+const TOPE = 9999999;
+
+const pesos = n => n ? "$\u00a0" + String(n).replace(/\B(?=(\d{3})+$)/g, ".") : "Consultar";
+// Limpia lo que se escribe: sin caracteres invisibles, sin espacios de más, con un largo máximo
+function texto(v, max, renglones) {
+  if (v === undefined || v === null) return "";
+  if (typeof v !== "string") mal("Ese texto no se puede usar.");
+  v = v.normalize("NFC").replace(/[\u0000-\u0009\u000b-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g, renglones ? "" : " ");
+  if (!renglones) v = v.replace(/\s+/g, " ");
+  v = v.trim();
+  if (v.length > max) mal("Es muy largo: hasta " + max + " letras.");
+  return v;
+}
+function precio(v) {
+  if (v === null || v === "" || v === 0) return null;
+  if (typeof v !== "number" || !Number.isInteger(v) || v < 1 || v > TOPE) mal("Ese precio no es válido.");
+  return v;
+}
+// El día en Villa General Belgrano. Cambia a las 4 de la mañana, así una noche larga cuenta como el mismo día
+const dia = (ahora = Date.now()) => new Date(ahora - 7 * 3600e3).toISOString().slice(0, 10);
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const fecha = d => { const [a, m, x] = d.split("-").map(Number); return `${x} de ${MESES[m - 1]} de ${a}`; };
+
+const partes = c => c.grupos.flatMap(g => g.partes);
+const platos = c => partes(c).flatMap(q => q.platos);
+const enPedido = p => p.pedido || p.nombre;
+// Un mismo plato puede estar en dos lugares de la carta (el tostado, por ejemplo): el precio cambia en los dos
+const gemelos = (c, p) => platos(c).filter(x => enPedido(x) === enPedido(p));
+const buscar = (c, id) => { for (const q of partes(c)) { const i = q.platos.findIndex(p => p.id === id); if (i >= 0) return [q, i, q.platos[i]]; } mal("Ese plato ya no está en la carta. Volvé a abrir el panel."); };
+const corto = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "plato";
+
+// Cada plato necesita un nombre propio en la lista para pedir, o el total saldría mal
+function nombrar(c, q, p) {
+  const n = p.nombre.charAt(0).toLowerCase() + p.nombre.slice(1);
+  let v = q.prefijo ? `${q.prefijo}, ${n}` : p.nombre;
+  if (platos(c).some(x => x !== p && enPedido(x) === v)) v += ` (${q.nombre.toLowerCase()})`;
+  let k = 2, b = v; while (platos(c).some(x => x !== p && enPedido(x) === v)) v = `${b} ${k++}`;
+  if (v === p.nombre) delete p.pedido; else p.pedido = v;
+}
+function campos(p, d) {
+  if ("nombre" in d) { p.nombre = texto(d.nombre, 60); if (!p.nombre) mal("Falta el nombre."); }
+  if ("texto" in d) { const t = texto(d.texto, 200); if (t) p.texto = t; else delete p.texto; }
+  if ("opciones" in d) {
+    if (!Array.isArray(d.opciones)) mal("Las opciones no se entienden.");
+    const o = [...new Set(d.opciones.map(x => texto(x, 40)).filter(Boolean))].map(x => x.replace(/\|/g, "/"));
+    if (o.length > 12) mal("Son demasiadas opciones: hasta 12.");
+    if (o.length === 1) mal("Con una sola opción no hay nada para elegir. Poné dos o más, o ninguna.");
+    if (o.length) p.opciones = o; else delete p.opciones;
+  }
+  if ("oculto" in d) { if (d.oculto) p.oculto = true; else delete p.oculto; }
+}
+const nuevoPrecio = (c, hoy) => { c.precios = hoy; c.nota = `Precios en pesos, actualizados el ${fecha(hoy)}.`; };
+const redondear = (n, a) => Math.max(a, Math.round(n / a) * a);
+
+// Un aumento, sin aplicarlo: sirve para mostrar antes cómo queda
+function aumento(c, o) {
+  const pct = o.pct, a = o.redondeo ?? 100;
+  if (typeof pct !== "number" || !Number.isFinite(pct) || pct === 0 || pct < -50 || pct > 100) mal("El porcentaje tiene que estar entre 50 % menos y 100 % más.");
+  if (![1, 10, 50, 100, 500].includes(a)) mal("Ese redondeo no se puede usar.");
+  if (o.partes !== undefined && (!Array.isArray(o.partes) || !o.partes.length)) mal("Elegí al menos una parte de la carta.");
+  const en = new Set(o.partes ?? partes(c).map(q => q.id)), L = [], ya = new Set();
+  for (const q of partes(c)) if (en.has(q.id)) for (const p of q.platos) if (p.precio && !ya.has(p.id)) {
+    const n = redondear(p.precio * (1 + pct / 100), a); if (n > TOPE) mal("Un precio queda demasiado alto.");
+    for (const x of gemelos(c, p)) { ya.add(x.id); if (n !== x.precio) L.push({ id: x.id, nombre: enPedido(x), antes: x.precio, ahora: n }); }
+  }
+  return L;
+}
+
+function aplicar(actual, o, ahora = Date.now()) {
+  if (!o || typeof o !== "object") mal("No se entendió el cambio.");
+  const c = structuredClone(actual), hoy = dia(ahora);
+  switch (o.que) {
+    case "plato": {
+      const [q, , p] = buscar(c, o.id), antes = structuredClone(p), R = [];
+      if (!o.datos || typeof o.datos !== "object") mal("No se entendió el cambio.");
+      const iguales = gemelos(c, p);
+      if ("precio" in o.datos) { const n = precio(o.datos.precio); if (n !== p.precio) { for (const x of iguales) x.precio = n; nuevoPrecio(c, hoy); R.push(`${pesos(antes.precio)} → ${pesos(n)}`); } }
+      if ("hoyNo" in o.datos) { const si = !!o.datos.hoyNo; if (si !== (p.hoyNo === hoy)) { for (const x of iguales) if (si) x.hoyNo = hoy; else delete x.hoyNo; R.push(si ? "hoy no hay" : "hay de nuevo"); } }
+      campos(p, o.datos);
+      if (p.nombre !== antes.nombre) { nombrar(c, q, p); R.push(`antes “${antes.nombre}”`); }
+      if ((p.texto || "") !== (antes.texto || "")) R.push("descripción");
+      if (JSON.stringify(p.opciones) !== JSON.stringify(antes.opciones)) R.push("opciones");
+      if (!!p.oculto !== !!antes.oculto) R.push(p.oculto ? "ya no se muestra" : "se muestra de nuevo");
+      if (!R.length) return { carta: actual, resumen: "" };
+      return { carta: c, resumen: `${p.nombre}: ${R.join(", ")}`, id: p.id };
+    }
+    case "nuevo": {
+      const q = partes(c).find(x => x.id === o.parte) || mal("Esa parte de la carta no existe.");
+      if (q.platos.length >= 60 || platos(c).length >= 400) mal("Esta parte de la carta ya tiene demasiados platos.");
+      const p = { id: "", nombre: "", precio: precio(o.datos?.precio) }; campos(p, { nombre: "", ...o.datos });
+      const ids = new Set(platos(c).map(x => x.id)); let i = corto(p.nombre), k = 2; while (ids.has(i)) i = `${corto(p.nombre)}-${k++}`; p.id = i;
+      q.platos.push(p); nombrar(c, q, p); nuevoPrecio(c, hoy);
+      return { carta: c, resumen: `Nuevo en ${q.nombre}: ${p.nombre}, ${pesos(p.precio)}`, id: p.id };
+    }
+    case "borrar": { const [q, i, p] = buscar(c, o.id); q.platos.splice(i, 1); return { carta: c, resumen: `Se borró ${p.nombre} de ${q.nombre}` }; }
+    case "mover": {
+      const [q, i, p] = buscar(c, o.id), j = i + (o.hacia === "arriba" ? -1 : 1);
+      if (j < 0 || j >= q.platos.length) return { carta: actual, resumen: "" };
+      q.platos.splice(i, 1); q.platos.splice(j, 0, p); return { carta: c, resumen: `${p.nombre}: más ${o.hacia === "arriba" ? "arriba" : "abajo"}`, id: p.id };
+    }
+    case "aumento": {
+      const L = aumento(c, o); if (!L.length) mal("Con ese porcentaje no cambia ningún precio.");
+      const n = new Map(L.map(x => [x.id, x.ahora])); for (const p of platos(c)) if (n.has(p.id)) p.precio = n.get(p.id);
+      nuevoPrecio(c, hoy); const donde = o.partes ? partes(c).filter(q => o.partes.includes(q.id)).map(q => q.nombre).join(", ") : "toda la carta";
+      return { carta: c, resumen: `${o.pct > 0 ? "Aumento" : "Rebaja"} del ${String(Math.abs(o.pct)).replace(".", ",")} % en ${donde} (${L.length} ${L.length === 1 ? "precio" : "precios"})` };
+    }
+    case "aviso": {
+      const t = texto(o.texto, 140); if (t) c.aviso = { texto: t, ...(o.hoy ? { hasta: hoy } : {}) }; else delete c.aviso;
+      if (JSON.stringify(c.aviso) === JSON.stringify(actual.aviso)) return { carta: actual, resumen: "" };
+      return { carta: c, resumen: t ? `Aviso: “${t}”` : "Se sacó el aviso" };
+    }
+    case "parte": {
+      const q = partes(c).find(x => x.id === o.id) || mal("Esa parte de la carta no existe.");
+      const t = texto(o.aparte, 200); if (t) q.aparte = t; else delete q.aparte;
+      if (q.aparte === partes(actual).find(x => x.id === o.id).aparte) return { carta: actual, resumen: "" };
+      return { carta: c, resumen: `${q.nombre}: ${t ? "nota nueva" : "sin nota"}` };
+    }
+    case "local": {
+      if (!Array.isArray(o.horarios) || o.horarios.length > 7) mal("Los horarios no se entienden.");
+      const h = o.horarios.map(x => [texto(x?.[0], 40), texto(x?.[1], 40)]).filter(x => x[0] || x[1]); if (h.some(x => !x[0] || !x[1])) mal("A un horario le falta el día o la hora.");
+      const t = texto(o.telefono, 24); if (t && !/^[\d\s()+-]{6,24}$/.test(t)) mal("Ese teléfono no es válido.");
+      c.local = { horarios: h, telefono: t }; if (JSON.stringify(c.local) === JSON.stringify(actual.local)) return { carta: actual, resumen: "" };
+      return { carta: c, resumen: "Horarios y teléfono" };
+    }
+  }
+  mal("No se entendió el cambio.");
+}
+
+/* Lo escribe fuentes/scripts/armar.py --panel */
+const FRANJAS = {
+ "te-en-hebras": "<picture><source type=\"image/avif\" srcset=\"img/te-a-560.avif 560w, img/te-a-840.avif 840w, img/te-a-1200.avif 1200w\" sizes=\"70vw\"><img src=\"img/te-a-840.webp\" srcset=\"img/te-a-560.webp 560w, img/te-a-840.webp 840w, img/te-a-1200.webp 1200w\" sizes=\"70vw\" width=\"840\" height=\"463\" alt=\"Taza de té servida en una mesa de la vereda\" loading=\"lazy\" fetchpriority=\"low\" decoding=\"async\"></picture>",
+ "waffles": "<picture><source type=\"image/avif\" srcset=\"img/waffle-a-560.avif 560w, img/waffle-a-840.avif 840w, img/waffle-a-1200.avif 1200w\" sizes=\"70vw\"><img src=\"img/waffle-a-840.webp\" srcset=\"img/waffle-a-560.webp 560w, img/waffle-a-840.webp 840w, img/waffle-a-1200.webp 1200w\" sizes=\"70vw\" width=\"840\" height=\"476\" alt=\"Waffle con frutillas, arándanos y banana\" loading=\"lazy\" fetchpriority=\"low\" decoding=\"async\"></picture>"
+};
+
+/* Dibuja los platos igual que fuentes/scripts/armar.py (hay una prueba que compara los dos) */
+const e = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+function plato(p, hoy) {
+  const no = p.hoyNo === hoy, op = p.opciones?.length ? ` data-op="${e(p.opciones.join("|"))}"` : "", t = p.texto ? `<small>${e(p.texto)}</small>` : "";
+  return `<li data-id="${e(p.id)}"><button type="button" class="plato" data-que="${e(p.pedido || p.nombre)}" data-precio="${p.precio || 0}"${op}${no ? " disabled" : ""}><span class="que"><span class="nombre">${e(p.nombre)}</span>${t}</span><span class="precio">${no ? "Hoy no hay" : pesos(p.precio)}</span><i aria-hidden="true"></i></button></li>`;
+}
+function parte(q, hoy) {
+  const L = q.platos.filter(p => !p.oculto); if (!L.length) return "";
+  const f = q.foto && FRANJAS[q.id] ? `<div class="franja">${FRANJAS[q.id]}</div>\n` : "", d = q.detalle ? ` <small>${e(q.detalle)}</small>` : "";
+  return `<div class="parte" data-id="${e(q.id)}">\n${f}<h4 class="pn">${e(q.nombre)}${d}</h4>\n<ul>\n${L.map(p => plato(p, hoy)).join("\n")}\n</ul>\n${q.aparte ? `<p class="aparte">${e(q.aparte)}</p>\n` : ""}</div>`;
+}
+function dibujar(c, ahora = Date.now(), sola = true) {
+  const hoy = dia(ahora), G = c.grupos;
+  let listas = G.map((g, i) => { const s = G[(i + 1) % G.length]; return `<div class="lista${i ? "" : " actual"}" id="p-${g.id}" aria-labelledby="s-${g.id}">\n<h3>${e(g.nombre)}</h3>\n${g.partes.map(q => parte(q, hoy)).filter(Boolean).join("\n")}\n<button type="button" class="sigue" data-ir="${s.id}"><span>${i < G.length - 1 ? "Seguí con" : "Volver a"}</span> ${e(s.nombre)}</button>\n</div>`; }).join("\n");
+  if (sola) listas = listas.replace(/h3>/g, "h2>").replace(/<h4/g, "<h3").replace(/<\/h4>/g, "</h3>");
+  const a = c.aviso && (!c.aviso.hasta || c.aviso.hasta === hoy) ? `<p class="aviso">${e(c.aviso.texto)}</p>` : "", D = c.local;
+  const datos = D.horarios.map(([d, h]) => `<div class="dato"><dt>${e(d)}</dt><dd>${e(h)}</dd></div>\n`).join("") + (D.telefono ? `<div class="dato"><dt>Teléfono</dt><dd><a href="tel:+54${D.telefono.replace(/\D/g, "").replace(/^54/, "")}">${e(D.telefono)}</a></dd></div>\n` : "");
+  return { listas, aviso: a, nota: c.nota, datos };
+}
+// Mete lo dibujado en la página ya armada, entre sus marcas
+function rellenar(html, d, version) {
+  const pone = (n, t) => { const a = html.indexOf(`<!--[${n}-->`), z = html.indexOf(`<!--${n}]-->`); if (a >= 0 && z > a) html = html.slice(0, a) + t + html.slice(z + n.length + 8); };
+  pone("listas", "\n" + d.listas + "\n"); pone("aviso", d.aviso); pone("nota", e(d.nota)); pone("datos", d.datos);
+  return html.replace('<html lang="es-AR">', `<html lang="es-AR" data-version="${version}">`);
+}
+
+// Hace de servidor en el modo de prueba. Usa las mismas reglas que el de verdad y guarda en este equipo
+globalThis.PRUEBA = (() => {
+  const K = "croissant-prueba"; let H = [{ version: 1, cuando: Date.now(), quien: "Vektro", resumen: "Carta inicial", doc: {"nota":"Precios en pesos, de la carta de diciembre de 2026.","local":{"horarios":[["Lunes a sábado","8:30 a 21:30"],["Domingos","desde las 15"]],"telefono":"3546 43-9190"},"grupos":[{"id":"cafe","nombre":"Café y té","foto":"cafe","alt":"Matcha latte con dibujo en la espuma y un croissant atrás","partes":[{"nombre":"Cafetería","aparte":"Con leche vegetal, de almendra o de coco, tiene un recargo.","platos":[{"nombre":"Taza chica o jarrito","precio":3500,"texto":"Espresso, cortado o lágrima","opciones":["Espresso","Cortado","Lágrima"],"pedido":"Taza chica","id":"taza-chica"},{"nombre":"Taza mediana o doble","precio":4500,"texto":"Latte, americano, chocolatada, café doble, té, flat white, cortado o lágrima","opciones":["Latte","Americano","Chocolatada","Café doble","Té","Flat white","Cortado","Lágrima"],"pedido":"Taza mediana","id":"taza-mediana"},{"nombre":"Tazón","precio":5000,"texto":"Latte, americano, cappuccino, moka, submarino o lágrima","opciones":["Latte","Americano","Cappuccino","Moka","Submarino","Lágrima"],"id":"tazon"},{"nombre":"Tazón XL","precio":6000,"id":"tazon-xl"},{"nombre":"Matcha","precio":5000,"texto":"Taza mediana. Ice matcha o matcha latte, con recargo","id":"matcha"},{"nombre":"Ice latte","precio":5000,"id":"ice-latte"},{"nombre":"Ice latte matcha","precio":5500,"id":"ice-latte-matcha"},{"nombre":"Ice matcha","precio":6900,"texto":"Con frutos rojos o con mango","opciones":["Frutos rojos","Mango"],"id":"ice-matcha"},{"nombre":"Iced mocca","precio":5500,"id":"iced-mocca"}],"id":"cafeteria"},{"nombre":"Té en hebras","prefijo":"Té en hebras","detalle":"El infusor sirve para repetir","foto":"te","alt":"Taza de té servida en una mesa de la vereda","platos":[{"nombre":"Para una persona","precio":4200,"pedido":"Té en hebras para una persona","id":"te-en-hebras-para-una-persona"},{"nombre":"Para dos personas","precio":6500,"pedido":"Té en hebras para dos personas","id":"te-en-hebras-para-dos-personas"}],"id":"te-en-hebras"}]},{"id":"desayuno","nombre":"Desayuno","foto":"desayuno","alt":"Croissants, mbejú, chipá y café servidos en una mesa","partes":[{"nombre":"Desayuno y merienda","prefijo":"Desayuno","platos":[{"nombre":"Clásico","precio":6000,"texto":"Café mediano y un croissant, o dos medialunas o criollos","opciones":["Con croissant","Con dos medialunas","Con dos criollos"],"pedido":"Desayuno clásico","id":"desayuno-clasico"},{"nombre":"Natural","precio":7500,"texto":"Café mediano o té, jugo de naranja pequeño, tostadas de pan integral, queso crema y mermelada artesanal","opciones":["Con café","Con té"],"pedido":"Desayuno natural","id":"desayuno-natural"},{"nombre":"Croissant VGB","precio":12000,"texto":"Café mediano, jugo de naranja pequeño, tostadas, jamón y queso, huevo revuelto y panceta","pedido":"Desayuno Croissant VGB","id":"desayuno-croissant-vgb"},{"nombre":"Sin TACC","precio":14000,"texto":"Café mediano, jugo de naranja pequeño, tostadas sin gluten, queso crema, mermelada casera y huevo revuelto","pedido":"Desayuno sin TACC","id":"desayuno-sin-tacc"},{"nombre":"Saludable","precio":9500,"texto":"Café mediano, jugo de naranja pequeño, yogur, granola, fruta de estación y huevo revuelto con panceta","pedido":"Desayuno saludable","id":"desayuno-saludable"},{"nombre":"Fit","precio":13000,"texto":"Café mediano, tostadas integrales, huevo revuelto, palta y tomates cherry","pedido":"Desayuno fit","id":"desayuno-fit"},{"nombre":"Guaraní","precio":6000,"texto":"Café mediano y dos chipá o scones","opciones":["Con chipá","Con scones"],"pedido":"Desayuno guaraní","id":"desayuno-guarani"},{"nombre":"Kids","precio":6000,"texto":"Chocolatada o lágrima, y muffin o medialuna con dulce de leche o Nutella","pedido":"Desayuno kids","id":"desayuno-kids"},{"nombre":"Yogur con granola","precio":3000,"id":"yogur-con-granola"}],"id":"desayuno-y-merienda"}]},{"id":"reposteria","nombre":"Repostería","foto":"reposteria","alt":"Croissant con crema, durazno y arándanos","partes":[{"nombre":"Nuestra repostería","platos":[{"nombre":"Croissant","precio":4500,"id":"croissant"},{"nombre":"Croissant con dulce de leche","precio":4800,"id":"croissant-con-dulce-de-leche"},{"nombre":"Croissant con crema","precio":4800,"texto":"Crema, durazno y arándanos","id":"croissant-con-crema"},{"nombre":"Croissant con Nutella","precio":5700,"id":"croissant-con-nutella"},{"nombre":"Croissant de jamón y queso","precio":5400,"id":"croissant-de-jamon-y-queso"},{"nombre":"Croissant de jamón crudo","precio":5400,"texto":"Con rúcula y queso","id":"croissant-de-jamon-crudo"},{"nombre":"Roll de canela","precio":4900,"id":"roll-de-canela"},{"nombre":"Budín","precio":3200,"texto":"La porción. Preguntá los sabores del día","pedido":"Porción de budín","id":"porcion-de-budin"},{"nombre":"Porción de torta","precio":9500,"texto":"Preguntá los sabores del día","id":"porcion-de-torta"},{"nombre":"Muffin o cupcake","precio":4500,"opciones":["Muffin","Cupcake"],"id":"muffin-o-cupcake"},{"nombre":"Scon de queso o chipá","precio":3500,"opciones":["Scon de queso","Chipá"],"id":"scon-de-queso-o-chipa"},{"nombre":"Medialuna","precio":1400,"id":"medialuna"},{"nombre":"Medialuna de jamón y queso","precio":2300,"id":"medialuna-de-jamon-y-queso"},{"nombre":"Medialuna con Nutella","precio":2600,"id":"medialuna-con-nutella"},{"nombre":"Criollitos","precio":2000,"texto":"La porción","pedido":"Porción de criollitos","id":"porcion-de-criollitos"},{"nombre":"Tostado de jamón y queso","precio":7900,"texto":"En pan árabe, con jamón y muzzarella","id":"tostado-de-jamon-y-queso"},{"nombre":"Tostado en pan de campo","precio":6800,"texto":"Con jamón y muzzarella","id":"tostado-en-pan-de-campo"}],"id":"nuestra-reposteria"},{"nombre":"Waffles","prefijo":"Waffle","foto":"waffle","alt":"Waffle con frutillas, arándanos y banana","platos":[{"nombre":"Miel y frutas de estación","precio":7500,"pedido":"Waffle con miel y frutas","id":"waffle-con-miel-y-frutas"},{"nombre":"Crema con frutillas o durazno","precio":7900,"opciones":["Frutillas","Durazno"],"pedido":"Waffle con crema","id":"waffle-con-crema"},{"nombre":"Dulce de leche con banana","precio":7500,"texto":"Y azúcar impalpable","pedido":"Waffle con dulce de leche y banana","id":"waffle-con-dulce-de-leche-y-banana"},{"nombre":"Nutella","precio":8500,"texto":"Con frutas o sola","opciones":["Con frutas","Sola"],"pedido":"Waffle con Nutella","id":"waffle-con-nutella"}],"id":"waffles"},{"nombre":"Postres","platos":[{"nombre":"Brownie con helado","precio":5800,"texto":"Con una bocha","id":"brownie-con-helado"},{"nombre":"Affogato","precio":6400,"texto":"Café y helado","id":"affogato"},{"nombre":"Tortas","precio":9500,"texto":"Preguntá cuáles hay hoy","pedido":"Porción de torta","id":"porcion-de-torta-2"}],"id":"postres"}]},{"id":"sintacc","nombre":"Sin TACC","foto":"sintacc","alt":"Mbejú con palta, huevo, rúcula y tomates cherry","partes":[{"nombre":"Sin TACC","platos":[{"nombre":"Mbejú","precio":6900,"texto":"Colación paraguaya a base de harina de mandioca","id":"mbeju"},{"nombre":"Mbejú relleno","precio":9500,"texto":"Jamón y queso; queso y tomate; muzzarella y pesto; o verdeo, panceta y muzzarella","opciones":["Jamón y queso","Queso y tomate","Muzzarella y pesto","Verdeo, panceta y muzzarella"],"id":"mbeju-relleno"},{"nombre":"Avocado mbejú para uno","precio":9500,"id":"avocado-mbeju-para-uno"},{"nombre":"Avocado mbejú para dos","precio":13500,"id":"avocado-mbeju-para-dos"},{"nombre":"Tostado sin TACC","precio":8200,"id":"tostado-sin-tacc"},{"nombre":"Omelette","precio":8700,"texto":"De jamón y queso, con ensalada","id":"omelette"},{"nombre":"Ensalada del día","precio":5800,"texto":"Preguntá cuál hay hoy","id":"ensalada-del-dia"},{"nombre":"Desayuno sin TACC","precio":14000,"texto":"Café mediano, jugo de naranja pequeño, tostadas sin gluten, queso crema, mermelada casera y huevo revuelto","id":"desayuno-sin-tacc-2"},{"nombre":"Cuadrado de coco y dulce de leche","precio":3000,"id":"cuadrado-de-coco-y-dulce-de-leche"},{"nombre":"Alfajor","precio":2800,"pedido":"Alfajor sin TACC","id":"alfajor-sin-tacc"},{"nombre":"Brownie","precio":3000,"pedido":"Brownie sin TACC","id":"brownie-sin-tacc"}],"id":"sin-tacc"}]},{"id":"salado","nombre":"Salado","foto":"wrap","alt":"Wrap de pollo con lechuga y tomate","partes":[{"nombre":"Para picar","platos":[{"nombre":"Tabla para dos","precio":17000,"texto":"Pan caliente, salame chacarero, queso holanda, queso tybo, lomo ahumado, jamón cocido y crudo, queso roquefort y queso brie","id":"tabla-para-dos"},{"nombre":"Tabla para cuatro","precio":27000,"texto":"Pan caliente, salame chacarero, queso holanda, lomo ahumado, jamón cocido y crudo, queso roquefort y queso brie","id":"tabla-para-cuatro"},{"nombre":"Empanadas","precio":3000,"texto":"De carne o de jamón y queso","opciones":["De carne","De jamón y queso"],"id":"empanadas"},{"nombre":"Canastitas de verdura","precio":3000,"id":"canastitas-de-verdura"},{"nombre":"Hummus","precio":5900,"texto":"Cazuela servida con pan pita","id":"hummus"},{"nombre":"Baba ganush","precio":5400,"texto":"Cazuela de puré de berenjena ahumado, con pan pita","id":"baba-ganush"},{"nombre":"Hummus y baba ganush","precio":9500,"texto":"Las dos cazuelas, con pan pita","id":"hummus-y-baba-ganush"},{"nombre":"Provoleta","precio":12000,"texto":"Queso provolone con rúcula y tomate cherry confitado","id":"provoleta"},{"nombre":"Rabas","precio":15000,"texto":"Anillos de calamar fritos. En porción o en cono para llevar","opciones":["En porción","En cono"],"id":"rabas"},{"nombre":"Cornalitos","precio":8000,"texto":"Fritos. En porción o en cono para llevar","opciones":["En porción","En cono"],"id":"cornalitos"},{"nombre":"Bastones de muzzarella","precio":8000,"id":"bastones-de-muzzarella"},{"nombre":"Papas fritas","precio":6100,"texto":"En porción o en cono para llevar","opciones":["En porción","En cono"],"id":"papas-fritas"},{"nombre":"Chicken fingers","precio":6100,"texto":"En porción o en cono para llevar","opciones":["En porción","En cono"],"id":"chicken-fingers"},{"nombre":"Milanesa con fritas","precio":10000,"texto":"Podés cambiar las fritas por ensalada","opciones":["Con fritas","Con ensalada"],"pedido":"Milanesa","id":"milanesa"},{"nombre":"Sándwich de milanesa","precio":12900,"texto":"Completo, con fritas","id":"sandwich-de-milanesa"}],"id":"para-picar"},{"nombre":"Nuestros sándwiches","platos":[{"nombre":"Tostado de jamón y queso","precio":7900,"texto":"En pan árabe, con jamón y muzzarella","id":"tostado-de-jamon-y-queso-2"},{"nombre":"Tostado en pan de campo","precio":6800,"texto":"Con jamón y muzzarella","id":"tostado-en-pan-de-campo-2"},{"nombre":"Carne desmechada","precio":12000,"texto":"En pan árabe, con verduras salteadas","pedido":"Sándwich de carne desmechada","id":"sandwich-de-carne-desmechada"},{"nombre":"Crudo y rúcula","precio":9500,"texto":"En pan árabe, con jamón crudo, queso y rúcula","pedido":"Sándwich de crudo y rúcula","id":"sandwich-de-crudo-y-rucula"},{"nombre":"Crudo y queso","precio":9500,"texto":"En pan árabe, con jamón crudo, queso y manteca","pedido":"Sándwich de crudo y queso","id":"sandwich-de-crudo-y-queso"},{"nombre":"Lomito y brie","precio":9500,"texto":"En pan árabe, con lomito ahumado a las finas hierbas, queso brie y tomates cherry","pedido":"Sándwich de lomito y brie","id":"sandwich-de-lomito-y-brie"},{"nombre":"Wrap de pollo","precio":11500,"id":"wrap-de-pollo"},{"nombre":"Wrap de carne de ternera","precio":13000,"id":"wrap-de-carne-de-ternera"}],"id":"nuestros-sandwiches"},{"nombre":"Pizzas","prefijo":"Pizza","detalle":"Individuales","platos":[{"nombre":"Muzzarella","precio":9900,"pedido":"Pizza de muzzarella","id":"pizza-de-muzzarella"},{"nombre":"Napolitana","precio":11500,"pedido":"Pizza napolitana","id":"pizza-napolitana"},{"nombre":"Jamón crudo y rúcula","precio":12000,"pedido":"Pizza de jamón crudo y rúcula","id":"pizza-de-jamon-crudo-y-rucula"},{"nombre":"Muzzarella y jamón cocido","precio":11800,"pedido":"Pizza de muzzarella y jamón cocido","id":"pizza-de-muzzarella-y-jamon-cocido"}],"id":"pizzas"}]},{"id":"bebidas","nombre":"Bebidas","foto":"bebidas","alt":"Vaso de jugo de naranja exprimido en el salón","partes":[{"nombre":"Licuados","prefijo":"Licuado","detalle":"Durazno, frutilla, banana o frutos rojos","platos":[{"nombre":"Al agua","precio":5000,"opciones":["Durazno","Frutilla","Banana","Frutos rojos"],"pedido":"Licuado al agua","id":"licuado-al-agua"},{"nombre":"Con leche","precio":6000,"opciones":["Durazno","Frutilla","Banana","Frutos rojos"],"pedido":"Licuado con leche","id":"licuado-con-leche"},{"nombre":"Con jugo de naranja exprimido","precio":6600,"opciones":["Durazno","Frutilla","Banana","Frutos rojos"],"pedido":"Licuado con jugo de naranja","id":"licuado-con-jugo-de-naranja"},{"nombre":"Limonada de 1 litro","precio":6000,"texto":"Con o sin azúcar","opciones":["Con azúcar","Sin azúcar"],"id":"limonada-de-1-litro"}],"id":"licuados"},{"nombre":"Sin alcohol","platos":[{"nombre":"Gaseosa línea Coca","precio":3500,"id":"gaseosa-linea-coca"},{"nombre":"Sprite","precio":3500,"id":"sprite"},{"nombre":"Agua con o sin gas","precio":3500,"opciones":["Con gas","Sin gas"],"pedido":"Agua","id":"agua"},{"nombre":"Agua saborizada Aquarius","precio":3000,"id":"agua-saborizada-aquarius"},{"nombre":"Kombucha","precio":4500,"id":"kombucha"},{"nombre":"Jugo exprimido, 330 ml","precio":4500,"id":"jugo-exprimido-330-ml"},{"nombre":"Jugo exprimido, 450 ml","precio":6000,"id":"jugo-exprimido-450-ml"}],"id":"sin-alcohol"},{"nombre":"Cervezas","prefijo":"Cerveza","platos":[{"nombre":"Artesanal La Toska, 500 ml","precio":6500,"pedido":"Cerveza La Toska de 500 ml","id":"cerveza-la-toska-de-500-ml"},{"nombre":"Artesanal La Toska, 1 litro","precio":9500,"pedido":"Cerveza La Toska de 1 litro","id":"cerveza-la-toska-de-1-litro"},{"nombre":"Heineken o Stella, 1 litro","precio":11800,"opciones":["Heineken","Stella"],"pedido":"Cerveza de 1 litro","id":"cerveza-de-1-litro"},{"nombre":"Rubia, 1 litro","precio":9500,"texto":"Preguntá qué marca hay","pedido":"Cerveza rubia de 1 litro","id":"cerveza-rubia-de-1-litro"},{"nombre":"Lata Stella o Heineken, 473 ml","precio":5500,"opciones":["Stella","Heineken"],"pedido":"Lata de cerveza","id":"lata-de-cerveza"},{"nombre":"Sol o Corona, botellita","precio":5500,"opciones":["Sol","Corona"],"pedido":"Botellita de cerveza","id":"botellita-de-cerveza"},{"nombre":"Sin alcohol","precio":5500,"pedido":"Cerveza sin alcohol","id":"cerveza-sin-alcohol"}],"id":"cervezas"},{"nombre":"Tragos","platos":[{"nombre":"Aperol spritz","precio":9500,"id":"aperol-spritz"},{"nombre":"Fernet con Coca-Cola","precio":9500,"id":"fernet-con-coca-cola"},{"nombre":"Gancia o vodka","precio":9500,"opciones":["Gancia","Vodka"],"pedido":"Trago","id":"trago"},{"nombre":"Gin","precio":9500,"texto":"Saborizado o gin tonic","opciones":["Saborizado","Gin tonic"],"id":"gin"},{"nombre":"Whisky, Baileys y licores","precio":null,"opciones":["Whisky","Baileys","Licor"],"pedido":"Bebida blanca","id":"bebida-blanca"}],"id":"tragos"},{"nombre":"Vinos","aparte":"Por otras etiquetas, consultá en la caja.","platos":[{"nombre":"Vino por copa","precio":4500,"id":"vino-por-copa"},{"nombre":"Cordero con Piel de Lobo","precio":8000,"id":"cordero-con-piel-de-lobo"},{"nombre":"Santa Julia","precio":9500,"texto":"Bivarietal, blanco o dulce","opciones":["Bivarietal","Blanco","Dulce"],"id":"santa-julia"},{"nombre":"Familia Gascón","precio":10500,"id":"familia-gascon"},{"nombre":"Escorihuela","precio":14900,"texto":"Cabernet","id":"escorihuela"},{"nombre":"Saint Felicien","precio":18000,"texto":"Cabernet","id":"saint-felicien"},{"nombre":"Rutini","precio":29000,"texto":"Cabernet malbec","id":"rutini"}],"id":"vinos"}]}]} }];
+  try { const g = JSON.parse(localStorage.getItem(K)); if (Array.isArray(g) && g.length) H = g; } catch {}
+  const ult = () => H[0], sale = (mas = {}) => ({ yo: { nombre: "Lourdes", usuario: "lourdes", rol: "duena" }, version: ult().version, carta: ult().doc, hoy: dia(), ...mas });
+  const f = async (ruta, d) => {
+    await new Promise(r => setTimeout(r, 180));
+    if (ruta === "panel") return sale();
+    if (ruta === "historial") return { cambios: H.map(({ doc, ...x }) => x) };
+    if (ruta === "cambio") {
+      let n; if (d.cambio.que === "volver") { const v = H.find(x => x.version === d.cambio.version), q = H.find(x => x.version === d.cambio.version + 1); if (!v) throw new Error("Esa versión ya no está guardada."); n = { carta: v.doc, resumen: "Se deshizo: " + (q ? q.resumen : "un cambio") }; } else n = aplicar(ult().doc, d.cambio);
+      if (n.resumen) { H.unshift({ version: ult().version + 1, cuando: Date.now(), quien: "Lourdes", resumen: n.resumen, doc: n.carta }); H = H.slice(0, 40); try { localStorage.setItem(K, JSON.stringify(H)); } catch {} }
+      return sale({ resumen: n.resumen, id: n.id, hecha: ult().version });
+    }
+    throw new Error("Eso no está en el modo de prueba.");
+  };
+  f.dibujo = () => ({ version: ult().version, ...dibujar(ult().doc, Date.now(), true) }); return f;
+})();
+
+{
+/* La contraseña se transforma acá, en el teléfono, y nunca sale de él. Al servidor viaja solo el resultado */
+const VUELTAS = 600000;
+async function transformar(clave, sal) {
+  if (!globalThis.crypto?.subtle) throw new Error("Este navegador es muy viejo para entrar de forma segura. Actualizalo o usá Chrome.");
+  const t = new TextEncoder(), k = await crypto.subtle.importKey("raw", t.encode(clave.normalize("NFKC")), "PBKDF2", false, ["deriveBits"]);
+  const b = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", iterations: VUELTAS, salt: t.encode("croissant|" + sal) }, k, 256);
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+}
+const OBVIAS = /^(.)\1+$|^(?:0?123456789\d*|9876543210?|qwertyuiop.*|asdfghjkl.*)$|contrase|password|croissant|belgrano|villageneral|manantiales/;
+function revisarClave(c, usuario) {
+  const s = c.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\s]/g, "");
+  if ([...c].length < 10) return `Tiene que tener 10 letras o más. Te faltan ${10 - [...c].length}.`;
+  if (OBVIAS.test(s) || (usuario && s.includes(usuario))) return "Es fácil de adivinar. Probá con tres palabras que no tengan que ver con el local.";
+  return "";
+}
+/* EL PANEL. Tocás un plato, cambiás lo que quieras y guardás. Cada cambio se ve al instante en la carta */
+
+/* 1 HERRAMIENTAS -------------------------------------------------------- */
+const $ = (s, d) => (d || document).querySelector(s), app = $("#app"), PRUEBA = globalThis.PRUEBA;
+function h(que, ...hijos) {   // h("button.boton", { onclick }, "Guardar")
+  const [t, ...c] = que.split("."), n = document.createElement(t); if (c.length) n.className = c.join(" ");
+  for (const x of hijos.flat(9)) {
+    if (x === null || x === undefined || x === false) continue;
+    if (typeof x === "object" && !(x instanceof Node)) for (const [k, v] of Object.entries(x)) { if (v === undefined || v === null || v === false) continue; if (k.startsWith("on") || ["value", "checked", "disabled", "htmlFor"].includes(k)) n[k] = v; else n.setAttribute(k, v === true ? "" : v); }
+    else n.append(x);
+  }
+  return n;
+}
+const azar = () => [...crypto.getRandomValues(new Uint8Array(16))].map(x => x.toString(16).padStart(2, "0")).join("");
+class SinRed extends Error {}
+class Afuera extends Error {}
+async function pedir(ruta, datos) {
+  if (PRUEBA) return PRUEBA(ruta, datos);
+  let r; const corte = new AbortController(), reloj = setTimeout(() => corte.abort(), 15000);
+  try { r = await fetch("/api/" + ruta, { method: datos ? "POST" : "GET", credentials: "same-origin", cache: "no-store", signal: corte.signal, headers: datos ? { "Content-Type": "application/json" } : {}, body: datos && JSON.stringify(datos) }); }
+  catch { throw new SinRed("No hay internet, o está muy lento. No se guardó nada: probá de nuevo."); } finally { clearTimeout(reloj); }
+  const d = r.status === 204 ? {} : await r.json().catch(() => ({ error: "Algo falló. Probá de nuevo en un minuto." }));
+  if (r.status === 401 && ruta !== "entrar") throw new Afuera(d.error); if (!r.ok) throw new Error(d.error || "Algo falló. Probá de nuevo."); return d;
+}
+// Un botón que trabaja: se bloquea mientras guarda y muestra el problema ahí mismo si algo sale mal
+async function trabajar(b, texto, tarea) {
+  if (b.disabled) return; const antes = b.textContent, f = b.closest("form, .hoja, main") || app; f.querySelectorAll(".problema").forEach(x => x.remove()); b.disabled = true; b.textContent = texto;
+  try { await tarea(); }
+  catch (e) { if (e instanceof Afuera) { cerrarHoja(true); return entrar(e.message); } if (!(e instanceof SinRed) && !e.message) throw e; const p = h("p.problema", { role: "alert" }, e.message); (b.closest(".pie-hoja") || b).before(p); p.scrollIntoView({ block: "nearest" }); }
+  finally { b.disabled = false; if (b.textContent === texto) b.textContent = antes; }
+}
+let relojBrindis;
+function brindis(t, deshacer) {
+  $(".brindis")?.remove(); clearTimeout(relojBrindis); const n = h("div.brindis", { role: "status" }, h("span", t), deshacer && h("button", { type: "button", onclick: deshacer }, "Deshacer")); (hoja || $(".ventana[open]") || document.body).append(n);
+  relojBrindis = setTimeout(() => { n.classList.add("va"); setTimeout(() => n.remove(), 250); }, deshacer ? 8000 : 4000);
+}
+const cuando = ms => { const f = new Date(ms), a = new Date(), hora = f.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit", hour12: false }), dias = Math.round((new Date(a).setHours(0, 0, 0, 0) - new Date(ms).setHours(0, 0, 0, 0)) / 864e5); return (dias === 0 ? "Hoy" : dias === 1 ? "Ayer" : f.toLocaleDateString("es-AR", { day: "numeric", month: "long" })) + " a las " + hora; };
+const plural = (n, u, v) => `${n} ${n === 1 ? u : v}`;
+const llano = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+function interruptor(texto, ayuda, prendido, cambia) { const i = h("input", { type: "checkbox", role: "switch", checked: prendido, onchange: () => cambia(i.checked) }); return h("label.llave", h("span", texto, ayuda && h("small", ayuda)), i); }
+function campo(rotulo, entrada, ayuda) { entrada.id ||= "c" + azar().slice(0, 8); let a; if (ayuda) { a = h("small", { id: entrada.id + "a" }, ayuda); entrada.setAttribute("aria-describedby", a.id); } return h("div.campo", h("label", { htmlFor: entrada.id }, rotulo), entrada, a); }
+
+/* 2 ESTADO Y GUARDADO --------------------------------------------------- */
+let yo, carta, version, hoy, vista = "carta", grupo = 0, busca = "";
+function recibir(d) { if (d.yo) yo = d.yo; carta = d.carta; version = d.version; hoy = d.hoy; }
+async function guardar(cambio, pedido = azar()) {
+  const d = await pedir("cambio", { cambio, pedido }); recibir(d); avisarVista(); if (vista === "carta") listar(d.id); return d;
+}
+const deshacer = d => async () => { try { await guardar({ que: "volver", version: d.hecha - 1, solo: d.hecha }); pintar(true); brindis("Quedó como antes"); } catch (e) { if (e instanceof Afuera) return entrar(e.message); brindis(e.message); } };
+const listo = (d, t) => brindis(t || "Listo, ya se ve en la carta", d.resumen && deshacer(d));
+
+/* 3 LA CARTA DE VERDAD, A LA VISTA -------------------------------------- */
+let marco;
+const DONDE = PRUEBA ? "carta.html" : "/carta.html", ORIGEN = location.protocol === "file:" ? "*" : location.origin;
+function avisarVista() { if (marco?.contentWindow) marco.contentWindow.postMessage(PRUEBA ? { croissant: "poner", ...PRUEBA.dibujo() } : { croissant: "actualizar" }, ORIGEN); }
+addEventListener("message", e => { if (marco && e.source === marco.contentWindow && e.data?.croissant === "lista") { if (PRUEBA) avisarVista(); mostrarParte(); } });
+function mostrarParte() { if (marco?.contentWindow && carta && vista === "carta" && !busca) marco.contentWindow.postMessage({ croissant: "ver", parte: carta.grupos[grupo].id }, ORIGEN); }
+const alLado = matchMedia("(min-width: 1000px)");
+function ponerMarco(en) { marco = h("iframe", { title: "Así se ve la carta", src: DONDE + "#" + carta.grupos[grupo].id }); en.append(marco); }
+function verCarta() {
+  const d = h("dialog.ventana", { "aria-label": "Así se ve la carta" }, h("header", h("strong", "Así la ven tus clientes"), h("button.boton.claro", { type: "button", onclick: () => d.close() }, "Volver")));
+  d.addEventListener("close", () => { d.remove(); marco = null; }); document.body.append(d); ponerMarco(d); d.showModal();
+}
+
+/* 4 HOJA: lo que sube desde abajo --------------------------------------- */
+let hoja;
+function abrirHoja(titulo, ...dentro) {
+  cerrarHoja(true); $(".brindis")?.remove(); const vuelve = document.activeElement; const d = hoja = h("dialog.hoja", { "aria-labelledby": "titulo-hoja" }, h("header", h("h2", { id: "titulo-hoja" }, titulo), h("button.cerrar", { type: "button", "aria-label": "Cerrar", onclick: () => cerrarHoja() })), dentro);
+  d.addEventListener("cancel", e => { e.preventDefault(); cerrarHoja(); }); d.addEventListener("click", e => { if (e.target === d) cerrarHoja(); }); d.vuelve = vuelve;
+  document.body.append(d); d.showModal(); return d;
+}
+function cerrarHoja(ya) { const d = hoja; if (!d) return; hoja = null; if (ya) { d.close(); return d.remove(); } d.classList.add("va"); setTimeout(() => { d.close(); d.remove(); if (d.vuelve?.isConnected) d.vuelve.focus({ preventScroll: true }); }, 200); }
+
+// El número grande: se escribe solo con números y los puntos se ponen solos
+function entradaPrecio(valor, cambia) {
+  const i = h("input.numero", { type: "text", inputmode: "numeric", autocomplete: "off", enterkeyhint: "done", placeholder: "Consultar", value: valor ? pesos(valor).slice(2) : "", "aria-label": "Precio en pesos" });
+  i.addEventListener("input", () => { const n = i.value.replace(/\D/g, "").replace(/^0+/, "").slice(0, 7); i.value = n ? pesos(+n).slice(2) : ""; cambia(n ? +n : null); });
+  return [i, h("div.precio-grande", h("span", { "aria-hidden": "true" }, "$"), i)];
+}
+function hojaPlato(p, q) {
+  const datos = {}, iguales = gemelos(carta, p).filter(x => x !== p), donde = iguales.map(x => partes(carta).find(k => k.platos.includes(x)).nombre), antes = h("p.antes"), pedido = azar();
+  let seguro = false; const decir = () => { const n = "precio" in datos ? datos.precio : p.precio; antes.textContent = n !== p.precio ? `Antes: ${pesos(p.precio)}` : p.precio ? "" : "Sin precio, la carta dice “Consultar”"; seguro = false; ok.textContent = "Guardar"; };
+  const [i, caja] = entradaPrecio(p.precio, n => { datos.precio = n; decir(); }), ok = h("button.boton", { type: "submit" }, "Guardar");
+  const raro = () => { const n = datos.precio, a = p.precio; if (seguro || !("precio" in datos) || !a || n === a) return ""; if (!n) return `Va a decir “Consultar” en lugar de ${pesos(a)}.`; if (n > a * 2.5 || n < a * .4) return `Pasa de ${pesos(a)} a ${pesos(n)}.`; return ""; };
+  const nombre = h("input", { type: "text", maxlength: 60, value: p.nombre, autocomplete: "off", oninput: () => datos.nombre = nombre.value }), texto = h("textarea", { rows: 3, maxlength: 200, value: p.texto || "", oninput: () => datos.texto = texto.value }), op = h("textarea", { rows: 4, value: (p.opciones || []).join("\n"), oninput: () => datos.opciones = op.value.split("\n") });
+  const mover = a => h("button.boton.linea", { type: "button", onclick: e => trabajar(e.currentTarget, "Moviendo…", async () => { await guardar({ que: "mover", id: p.id, hacia: a }); brindis("Listo, se movió un lugar"); }) }, a === "arriba" ? "Subir un lugar" : "Bajar un lugar");
+  const borrar = h("div.borrar", h("button.texto-rojo", { type: "button", onclick: () => borrar.replaceChildren(h("p", `¿Borrar ${p.nombre} de la carta?`), h("div.dos", h("button.boton.rojo", { type: "button", onclick: e => trabajar(e.currentTarget, "Borrando…", async () => { const d = await guardar({ que: "borrar", id: p.id }, pedido); cerrarHoja(); listo(d, "Se borró"); }) }, "Sí, borrar"), h("button.boton.linea", { type: "button", onclick: () => borrar.replaceChildren(primero) }, "No"))) }, "Borrar este plato")), primero = borrar.firstChild;
+  const f = h("form", { onsubmit: e => { e.preventDefault(); const r = raro(); if (r) { seguro = true; antes.textContent = r + " ¿Está bien?"; ok.textContent = "Sí, guardar"; return; } trabajar(ok, "Guardando…", async () => { const d = Object.keys(datos).length ? await guardar({ que: "plato", id: p.id, datos }, pedido) : { resumen: "" }; cerrarHoja(); if (d.resumen) listo(d); }); } },
+    h("div.cuerpo", caja, antes, donde.length ? h("p.dato", `También está en ${donde.join(" y ")}. El precio cambia en los dos lados.`) : null,
+      interruptor("Hoy no hay", "Mañana vuelve solo", p.hoyNo === hoy, v => datos.hoyNo = v),
+      h("details", h("summary", "Cambiar nombre, descripción y más"), campo("Nombre", nombre), campo("Descripción", texto, "Con qué viene. Puede quedar vacía."), campo("Opciones para elegir", op, "Una por renglón. Por ejemplo, los sabores."),
+        interruptor("Esconder de la carta", "No se ve hasta que lo vuelvas a mostrar", !!p.oculto, v => datos.oculto = v), h("div.dos", mover("arriba"), mover("abajo")), borrar)),
+    h("div.pie-hoja", ok));
+  decir(); abrirHoja(p.nombre, f); if (!busca || matchMedia("(pointer: fine)").matches) i.focus(); else i.focus(); i.setSelectionRange(i.value.length, i.value.length);
+}
+function hojaNuevo(q) {
+  const datos = { precio: null }, pedido = azar(), [i, caja] = entradaPrecio(null, n => datos.precio = n), nombre = h("input", { type: "text", maxlength: 60, autocomplete: "off", required: true, oninput: () => datos.nombre = nombre.value }), texto = h("textarea", { rows: 2, maxlength: 200, oninput: () => datos.texto = texto.value }), ok = h("button.boton", { type: "submit" }, "Agregar a la carta");
+  abrirHoja(`Nuevo en ${q.nombre}`, h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Guardando…", async () => { const d = await guardar({ que: "nuevo", parte: q.id, datos }, pedido); cerrarHoja(); listo(d); }); } }, h("div.cuerpo", campo("Nombre", nombre), h("p.rotulo", "Precio"), caja, h("p.antes", "Sin precio, la carta dice “Consultar”"), campo("Descripción", texto, "Con qué viene. Puede quedar vacía.")), h("div.pie-hoja", ok))); nombre.focus();
+}
+function hojaNota(q) {
+  const t = h("textarea", { rows: 3, maxlength: 200, value: q.aparte || "" }), ok = h("button.boton", { type: "submit" }, "Guardar");
+  abrirHoja(`Nota de ${q.nombre}`, h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Guardando…", async () => { const d = await guardar({ que: "parte", id: q.id, aparte: t.value }); cerrarHoja(); if (d.resumen) listo(d); }); } }, h("div.cuerpo", campo("Nota", t, "Se ve en letra chica al final de esta parte.")), h("div.pie-hoja", ok))); t.focus();
+}
+
+/* 5 VISTAS --------------------------------------------------------------- */
+const cabeza = (t, ...mas) => h("header.cabeza", h("h1", { tabindex: -1 }, t), mas);
+let lugar;
+function vistaCarta() {
+  const b = h("input.buscar", { type: "search", placeholder: "Buscar un plato", "aria-label": "Buscar un plato", value: busca, enterkeyhint: "search", autocomplete: "off", oninput: () => { busca = b.value; listar(); } });
+  const tira = h("div.tira", { role: "tablist", "aria-label": "Partes de la carta" }, carta.grupos.map((g, i) => h("button", { type: "button", role: "tab", "aria-selected": String(i === grupo), onclick: e => { grupo = i; busca = b.value = ""; tira.querySelectorAll("button").forEach((x, k) => x.setAttribute("aria-selected", String(k === i))); const x = e.currentTarget; tira.scrollTo({ left: x.offsetLeft - (tira.clientWidth - x.offsetWidth) / 2, behavior: "smooth" }); listar(); if (lugar.getBoundingClientRect().top < 0) scrollTo(0, 0); mostrarParte(); } }, g.nombre)));
+  lugar = h("div.lugar"); const m = h("main", cabeza("Tu carta", h("button.boton.claro.ver", { type: "button", onclick: verCarta }, "Ver la carta")), h("div.arriba", b, tira), lugar); listar(); return m;
+}
+function fila(p, q, marca) {
+  const e = [p.hoyNo === hoy && "Hoy no hay", p.oculto && "Escondido"].filter(Boolean).join(". ");
+  return h("li", h("button.fila", { type: "button", "data-id": p.id, class: "fila" + (e ? " apagado" : "") + (marca === p.id ? " recien" : ""), onclick: () => hojaPlato(p, q) }, h("span.nombre", p.nombre, (e || (busca && q.nombre)) && h("small", e || q.nombre)), h("span.precio", pesos(p.precio))));
+}
+function listar(marca) {
+  if (!lugar) return; const n = llano(busca.trim());
+  if (n) { const L = partes(carta).flatMap(q => q.platos.filter(p => llano(p.nombre + " " + (p.texto || "")).includes(n)).map(p => [p, q])); lugar.replaceChildren(L.length ? h("ul", L.map(([p, q]) => fila(p, q, marca))) : h("p.nada", `No hay ningún plato con “${busca.trim()}”.`)); return; }
+  lugar.replaceChildren(...carta.grupos[grupo].partes.map(q => h("section", h("h2", q.nombre), h("ul", q.platos.map(p => fila(p, q, marca))), h("div.abajo", h("button.mas", { type: "button", onclick: () => hojaNuevo(q) }, "Agregar un plato"), h("button.mas", { type: "button", onclick: () => hojaNota(q) }, q.aparte ? "Cambiar la nota" : "Agregar una nota")))));
+}
+function vistaPrecios() {
+  let sube = true, pct = 10, redondeo = 100, cuales = null; const quedan = h("div.quedan"), ok = h("button.boton", { type: "button" });
+  const n = h("input.numero", { type: "text", inputmode: "decimal", value: "10", "aria-label": "Porcentaje", autocomplete: "off", oninput: () => { n.value = n.value.replace(/[^\d,.]/g, "").replace(".", ",").replace(/(,\d?).*$/, "$1").slice(0, 5); pct = parseFloat(n.value.replace(",", ".")) || 0; ver(); } });
+  const paso = d => h("button.paso", { type: "button", "aria-label": d > 0 ? "Uno más" : "Uno menos", onclick: () => { pct = Math.min(100, Math.max(1, Math.round(pct) + d)); n.value = String(pct); ver(); } }, d > 0 ? "+" : "−");
+  const elegir = (rot, L, actual, cambia) => h("div.elegir", { role: "radiogroup", "aria-label": rot }, L.map(([v, t]) => h("button", { type: "button", role: "radio", "aria-checked": String(v === actual), onclick: e => { e.currentTarget.parentNode.querySelectorAll("button").forEach(x => x.setAttribute("aria-checked", "false")); e.currentTarget.setAttribute("aria-checked", "true"); cambia(v); ver(); } }, t)));
+  const lista = h("div.partes", { hidden: true }, partes(carta).map(q => { const c = h("input", { type: "checkbox", value: q.id, onchange: () => { cuales = [...lista.querySelectorAll("input:checked")].map(x => x.value); ver(); } }); return h("label", c, h("span", q.nombre)); }));
+  const cambio = () => ({ que: "aumento", pct: (sube ? 1 : -1) * pct, redondeo, ...(cuales ? { partes: cuales } : {}) }); let todo = false;
+  function ver() {
+    let L = [], mal = ""; try { L = aumento(carta, cambio()); } catch (e) { mal = e.message; } const muestra = todo ? L : L.filter((_, i) => i % Math.max(1, Math.floor(L.length / 5)) === 0).slice(0, 5);
+    quedan.replaceChildren(...(mal ? [h("p.nada", mal)] : L.length ? [h("h2", "Así quedan"), h("ul", muestra.map(x => h("li", h("span", x.nombre), h("s", pesos(x.antes)), h("b", pesos(x.ahora))))), L.length > 5 && h("button.mas", { type: "button", onclick: () => { todo = !todo; ver(); } }, todo ? "Ver menos" : `Ver los ${L.length} precios`)].filter(Boolean) : [h("p.nada", "Con ese porcentaje no cambia ningún precio.")]));
+    ok.textContent = `${sube ? "Subir" : "Bajar"} ${plural(L.length, "precio", "precios")}`; ok.disabled = !L.length;
+  }
+  let pedido = azar(); ok.onclick = () => trabajar(ok, "Guardando…", async () => { const d = await guardar(cambio(), pedido); pedido = azar(); pintar(true); listo(d, `Listo, ${sube ? "subieron" : "bajaron"} los precios`); });
+  const m = h("main", cabeza("Cambiar todos los precios"), h("div.bloque", elegir("Subir o bajar", [[true, "Subir"], [false, "Bajar"]], true, v => sube = v), h("div.porciento", paso(-1), h("div.precio-grande", n, h("span", { "aria-hidden": "true" }, "%")), paso(1))),
+    h("div.bloque", h("p.rotulo", "¿Dónde?"), elegir("Dónde", [["todo", "En toda la carta"], ["partes", "Solo en algunas partes"]], "todo", v => { lista.hidden = v === "todo"; cuales = v === "todo" ? null : [...lista.querySelectorAll("input:checked")].map(x => x.value); }), lista),
+    h("div.bloque", h("p.rotulo", "Redondear a"), elegir("Redondear a", [[50, "$\u00a050"], [100, "$\u00a0100"], [500, "$\u00a0500"]], 100, v => redondeo = v)), quedan, h("div.accion", ok)); ver(); return m;
+}
+function vistaAviso() {
+  const a = carta.aviso && (!carta.aviso.hasta || carta.aviso.hasta === hoy) ? carta.aviso : null; let solo = a ? !!a.hasta : true; const muestra = h("p.muestra"), t = h("textarea", { rows: 3, maxlength: 140, value: a?.texto || "", oninput: () => ver() }), ok = h("button.boton", { type: "button" }, "Mostrar en la carta");
+  const ver = () => { muestra.textContent = t.value.trim() || "Acá vas a ver cómo queda"; muestra.classList.toggle("vacia", !t.value.trim()); ok.disabled = !t.value.trim(); };
+  const manda = (texto, dice) => async () => { const d = await guardar({ que: "aviso", texto, hoy: solo }); pintar(true); if (d.resumen) listo(d, dice); else brindis("El aviso ya estaba así"); };
+  ok.onclick = () => trabajar(ok, "Guardando…", manda(t.value, "Listo, el aviso ya se ve"));
+  const m = h("main", cabeza("Aviso para tus clientes"), h("p.intro", "Aparece arriba de la carta. Sirve para contar algo del día."), h("div.bloque", campo("Qué querés avisar", t), h("div.ideas", ["Hoy cerramos a las 18.", "Hoy abrimos a las 15.", "Hoy cobramos solo en efectivo."].map(x => h("button", { type: "button", onclick: () => { t.value = x; ver(); t.focus(); } }, x))), interruptor("Solo por hoy", "Mañana se va solo", solo, v => solo = v)), h("div.bloque", h("p.rotulo", "Así se ve"), muestra), h("div.accion", ok, a && h("button.boton.linea", { type: "button", onclick: e => trabajar(e.currentTarget, "Sacando…", manda("", "Listo, el aviso ya no se ve")) }, "Sacar el aviso"))); ver(); return m;
+}
+function vistaMas() {
+  const ir = (t, d, f) => h("li", h("button.fila", { type: "button", onclick: f }, h("span.nombre", t, h("small", d))));
+  return h("main", cabeza("Más"), h("ul.menu", ir("Últimos cambios", "Quién cambió qué, y volver atrás", () => entrarA(vistaHistorial)), ir("Horarios y teléfono", "Los que se ven en la página", hojaLocal), yo.rol !== "equipo" && !PRUEBA && ir("Personas", "Quién puede usar este panel", () => entrarA(vistaPersonas)), !PRUEBA && ir("Cambiar mi contraseña", yo.nombre, hojaClave), !PRUEBA && ir("Salir", "En este equipo", async () => { try { await pedir("salir", {}); } catch {} entrar(); })), PRUEBA && h("p.intro", "Este es el modo de prueba: los cambios quedan solo en este equipo."));
+}
+const volver = () => h("button.volver", { type: "button", onclick: () => pintar() }, "Volver");
+async function entrarA(f) { const c = $("#centro"); c.replaceChildren(h("main", h("p.espera", "Un momento…"))); scrollTo(0, 0); try { c.replaceChildren(await f()); } catch (e) { if (e instanceof Afuera) return entrar(e.message); c.replaceChildren(h("main", volver(), h("p.problema", { role: "alert" }, e.message))); } }
+async function vistaHistorial() {
+  const { cambios } = await pedir("historial"); const fin = cambios.length - 1;
+  return h("main", volver(), cabeza("Últimos cambios"), h("ul.historia", cambios.map((c, i) => h("li", h("p", c.resumen), h("small", `${cuando(c.cuando)}, ${c.quien}`), i < fin && h("button.mas", { type: "button", onclick: () => { const ok = h("button.boton", { type: "button", onclick: () => trabajar(ok, "Volviendo…", async () => { await guardar({ que: "volver", version: cambios[i + 1].version }); cerrarHoja(); entrarA(vistaHistorial); brindis("Listo, la carta quedó como antes"); }) }, "Sí, volver"); abrirHoja("¿Volver atrás?", h("div.cuerpo", h("p", "La carta va a quedar como estaba antes de este cambio:"), h("p.cita", c.resumen), i > 0 && h("p", `También se deshacen ${i === 1 ? "el cambio que hiciste" : `los ${i} cambios que hiciste`} después.`)), h("div.pie-hoja", ok)); } }, i ? "Volver a antes de esto" : "Deshacer")))));
+}
+function hojaLocal() {
+  const L = [...carta.local.horarios.map(x => [...x]), ["", ""]], caja = h("div.horarios"), tel = h("input", { type: "text", inputmode: "tel", value: carta.local.telefono || "", autocomplete: "off", maxlength: 24 }), ok = h("button.boton", { type: "submit" }, "Guardar");
+  L.forEach((x, i) => caja.append(h("div.dos", h("input", { type: "text", value: x[0], placeholder: "Días", "aria-label": `Días, renglón ${i + 1}`, maxlength: 40, oninput: e => x[0] = e.target.value }), h("input", { type: "text", value: x[1], placeholder: "Horario", "aria-label": `Horario, renglón ${i + 1}`, maxlength: 40, oninput: e => x[1] = e.target.value }))));
+  abrirHoja("Horarios y teléfono", h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Guardando…", async () => { const d = await guardar({ que: "local", horarios: L, telefono: tel.value }); cerrarHoja(); if (d.resumen) listo(d, "Listo, ya se ve en la página"); }); } }, h("div.cuerpo", h("p.rotulo", "Horarios"), caja, h("p.dato", "Para sacar un renglón, dejalo vacío."), campo("Teléfono", tel)), h("div.pie-hoja", ok)));
+}
+async function vistaPersonas() {
+  const { personas } = await pedir("personas");
+  const roles = { duena: "Administra el local", equipo: "Solo cambia la carta", vektro: "Soporte" };
+  return h("main", volver(), cabeza("Personas"), h("ul.historia", personas.map(p => h("li", h("p", p.nombre + (p.yo ? " (vos)" : "")), h("small", `${roles[p.rol]}. ${p.activa ? (p.equipos.length ? "Entró en: " + p.equipos.join(", ") : "Sin sesiones abiertas") : "Todavía no eligió su contraseña"}`), !p.yo && h("div.abajo", h("button.mas", { type: "button", onclick: e => trabajar(e.currentTarget, "Un momento…", async () => hojaLink(p.nombre, await pedir("personas/link", { id: p.id }))) }, p.activa ? "Olvidó su contraseña" : "Crear otro link"), h("button.mas", { type: "button", onclick: () => { const ok = h("button.boton.rojo", { type: "button", onclick: () => trabajar(ok, "Quitando…", async () => { await pedir("personas/quitar", { id: p.id }); cerrarHoja(); entrarA(vistaPersonas); brindis(`${p.nombre} ya no puede entrar`); }) }, "Sí, quitar"); abrirHoja(`¿Quitar a ${p.nombre}?`, h("div.cuerpo", h("p", "No va a poder entrar más al panel, tampoco donde ya lo tenía abierto.")), h("div.pie-hoja", ok)); } }, "Quitar"))))), h("div.accion", h("button.boton", { type: "button", onclick: hojaSumar }, "Sumar a alguien")));
+}
+function hojaSumar() {
+  let rol = "equipo"; const n = h("input", { type: "text", maxlength: 30, autocomplete: "off", required: true }), ok = h("button.boton", { type: "submit" }, "Crear su link");
+  abrirHoja("Sumar a alguien", h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Un momento…", async () => { const d = await pedir("personas/sumar", { nombre: n.value, rol }); entrarA(vistaPersonas); hojaLink(n.value.trim(), d); }); } }, h("div.cuerpo", campo("Nombre", n), interruptor("Puede sumar y quitar personas", "Dejalo apagado para alguien del equipo", false, v => rol = v ? "duena" : "equipo")), h("div.pie-hoja", ok))); n.focus();
+}
+function hojaLink(nombre, d) {
+  const l = `${location.origin}/panel/#entrar=${d.token}`, c = h("button.boton", { type: "button", onclick: async () => { try { await navigator.clipboard.writeText(l); c.textContent = "Copiado"; } catch { r.select(); } } }, "Copiar el link"), r = h("input", { type: "text", readonly: true, value: l, "aria-label": "Link", onfocus: () => r.select() });
+  abrirHoja(`Link para ${nombre}`, h("div.cuerpo", h("p", `Mandáselo a ${nombre}. Con ese link elige su contraseña y entra. Su usuario es `, h("strong", d.usuario), "."), r, h("p.dato", "Sirve una sola vez y vence en 3 días. No se lo pases a nadie más.")), h("div.pie-hoja", navigator.share && h("button.boton", { type: "button", onclick: () => navigator.share({ text: `Hola ${nombre}, este es tu acceso al panel de la carta de Croissant: ${l}` }).catch(() => {}) }, "Compartir"), c));
+}
+function claves(usuario) {
+  const a = h("input", { type: "password", autocomplete: "new-password", required: true, maxlength: 128, oninput: () => nota.textContent = a.value ? revisarClave(a.value, usuario) || "Es buena." : "" }), nota = h("small", { role: "status" }), c = campo("Contraseña nueva", a, "10 letras o más. Tres palabras sueltas son fáciles de recordar y difíciles de adivinar."); c.append(nota, ojo(a)); return [a, c];
+}
+const ojo = i => h("button.ojo", { type: "button", "aria-pressed": "false", onclick: e => { const v = i.type === "password"; i.type = v ? "text" : "password"; e.currentTarget.textContent = v ? "Ocultar" : "Mostrar"; e.currentTarget.setAttribute("aria-pressed", String(v)); } }, "Mostrar");
+function hojaClave() {
+  const v = h("input", { type: "password", autocomplete: "current-password", required: true, maxlength: 128 }), [a, c] = claves(yo.usuario), ok = h("button.boton", { type: "submit" }, "Cambiar");
+  abrirHoja("Cambiar mi contraseña", h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Un momento…", async () => { const m = revisarClave(a.value, yo.usuario); if (m) throw new Error(m); const { sal } = await pedir("sal?usuario=" + encodeURIComponent(yo.usuario)); await pedir("clave", { actual: await transformar(v.value, sal), nueva: await transformar(a.value, sal) }); cerrarHoja(); brindis("Listo. En los otros equipos hay que entrar de nuevo"); }); } }, h("div.cuerpo", h("input", { type: "text", autocomplete: "username", value: yo.usuario, hidden: true }), campo("Contraseña actual", v), c), h("div.pie-hoja", ok)));
+}
+
+/* 6 ENTRAR --------------------------------------------------------------- */
+const LOGO = () => h("img.logo", { src: PRUEBA ? "img/icono.svg" : "../img/icono.svg", alt: "", width: 84, height: 84 });
+function puerta(...x) { lugar = marco = null; document.body.className = "puerta"; app.replaceChildren(h("main", x)); scrollTo(0, 0); }
+function entrar(motivo) {
+  const u = h("input", { type: "text", autocomplete: "username", autocapitalize: "none", spellcheck: "false", required: true, maxlength: 30 }), c = h("input", { type: "password", autocomplete: "current-password", required: true, maxlength: 128 }), ok = h("button.boton", { type: "submit" }, "Entrar"), pc = campo("Contraseña", c); pc.append(ojo(c)); try { u.value = localStorage.getItem("croissant-usuario") || ""; } catch {}
+  puerta(LOGO(), h("h1", "Tu carta"), motivo && h("p.intro", motivo), h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Entrando…", async () => { const { sal } = await pedir("sal?usuario=" + encodeURIComponent(u.value)); await pedir("entrar", { usuario: u.value, clave: await transformar(c.value, sal) }); try { localStorage.setItem("croissant-usuario", u.value.trim()); } catch {} await abrir(); }); } }, campo("Usuario", u), pc, ok), h("details", h("summary", "Me olvidé la contraseña"), h("p", "Escribile a Vektro y te pasamos un link nuevo para elegir otra.")));
+}
+async function conLink(token) {
+  puerta(h("p.espera", "Un momento…")); let d; try { d = await pedir("invitacion", { token }); } catch (e) { return entrar(e.message); }
+  const [a, c] = claves(d.usuario), ok = h("button.boton", { type: "submit" }, "Guardar y entrar");
+  puerta(LOGO(), h("h1", `Hola, ${d.nombre}`), h("p.intro", "Elegí tu contraseña para entrar al panel. La sabés solo vos."), h("form", { onsubmit: e => { e.preventDefault(); trabajar(ok, "Un momento…", async () => { const m = revisarClave(a.value, d.usuario); if (m) throw new Error(m); await pedir("activar", { token, clave: await transformar(a.value, d.sal) }); try { localStorage.setItem("croissant-usuario", d.usuario); } catch {} await abrir(); }); } }, h("p.rotulo", "Tu usuario: ", h("strong", d.usuario)), h("input", { type: "text", autocomplete: "username", value: d.usuario, hidden: true, readonly: true }), c, ok));
+}
+
+/* 7 ARMADO ---------------------------------------------------------------- */
+const VISTAS = { carta: ["Carta", vistaCarta], precios: ["Precios", vistaPrecios], aviso: ["Aviso", vistaAviso], mas: ["Más", vistaMas] };
+function pintar(quieta) {
+  const y = scrollY; document.body.className = PRUEBA ? "prueba" : ""; lugar = null; let c = $("#centro");
+  if (!c) { c = h("div", { id: "centro" }); const lado = h("aside", { "aria-label": "Así se ve la carta" }); app.replaceChildren(c, h("nav", { "aria-label": "Panel" }, Object.entries(VISTAS).map(([k, [t]]) => h("button", { type: "button", "data-v": k, onclick: () => { $(".brindis")?.remove(); vista = k; busca = ""; pintar(); $("h1", c)?.focus({ preventScroll: true }); } }, h("i", { class: "i-" + k, "aria-hidden": "true" }), t))), lado); const acomodar = () => { if (alLado.matches && !marco) ponerMarco(lado); else if (!alLado.matches && marco && lado.contains(marco)) { marco.remove(); marco = null; } }; acomodar(); alLado.onchange = acomodar; }
+  c.replaceChildren(VISTAS[vista][1]()); app.querySelectorAll("nav button").forEach(b => { if (b.dataset.v === vista) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); }); scrollTo(0, quieta ? y : 0);
+}
+async function abrir() { recibir(await pedir("panel")); vista = "carta"; $("#centro")?.remove(); pintar(); }
+// Si alguien cambió algo desde otro teléfono, al volver a mirar el panel ya está al día
+document.addEventListener("visibilitychange", async () => { if (document.hidden || !carta || !$("#centro") || hoja) return; try { const d = await pedir("panel"); if (d.version !== version || d.hoy !== hoy) { recibir(d); if (vista === "carta") listar(); } } catch (e) { if (e instanceof Afuera) entrar(e.message); } });
+(async () => {
+  const t = /^#entrar=([\w-]{20,})$/.exec(location.hash); if (t) { history.replaceState(null, "", location.pathname); return conLink(t[1]); }
+  try { await abrir(); } catch (e) { if (e instanceof Afuera) return entrar(); puerta(LOGO(), h("h1", "Tu carta"), h("p.problema", { role: "alert" }, e.message), h("button.boton", { type: "button", onclick: () => location.reload() }, "Probar de nuevo")); }
+})();
+}
+})();
+</script>
+</body>
+</html>
